@@ -1,0 +1,1690 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="上海中小学生竞赛全景：从幼儿园到高三的鱼骨时间线、证书难度与雷达评级、普娃分层评估与六方视角对照。数据截至 2026 年 12 月 2 日，非官方发布，仅供参考。" />
+    <meta property="og:title" content="上海中小学生竞赛时间线" />
+    <meta property="og:description" content="证书在上海升学中的真实位置：小升初与中考明文脱钩，强基破格只认国赛银牌以上。含鱼骨时间线、普娃可参与清单与六方视角对照。" />
+    <meta property="og:type" content="article" />
+    <link rel="icon" href="data:," />
+    <title>上海中小学生竞赛时间线</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.75rem; }
+      * { box-sizing: border-box; }
+      :root{
+        color-scheme: light dark;
+        --bg:#f2f4f6; --bg2:#e9edf1; --panel:#ffffff; --panel2:#f7f9fa;
+        --ink:#17293d; --ink2:#43566b; --ink3:#5d6f81;
+        --line:#d5dde4; --line2:#bfcbd6;
+        --navy:#173f5f; --teal:#0e7a6d; --amber:#b45f13; --red:#b3372c; --gold:#856a0e;
+        --chip-bg:#eef3f6;
+        --shadow:0 1px 2px rgba(23,41,61,.06),0 8px 24px -12px rgba(23,41,61,.18);
+        --spine:#173f5f;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#0d141d; --bg2:#0a1017; --panel:#152130; --panel2:#111c2a;
+          --ink:#e7eef5; --ink2:#b3c2d1; --ink3:#8496a8;
+          --line:#26374a; --line2:#33485f;
+          --navy:#7fb0d9; --teal:#3ec2b2; --amber:#e09a4e; --red:#e07a6d; --gold:#d9bc55;
+          --chip-bg:#1b2a3c;
+          --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -12px rgba(0,0,0,.6);
+          --spine:#3d6a94;
+        }
+      }
+      html{ scroll-behavior:smooth; scroll-padding-top:64px; }
+      :focus-visible{ outline:2px solid var(--teal); outline-offset:2px; border-radius:4px; }
+      body{ margin:0; background:var(--bg); color:var(--ink);
+        font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",sans-serif;
+        font-size:15.5px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+      .wrap{ max-width:1180px; margin:0 auto; padding:0 20px 80px; }
+      h1,h2,h3{ font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; line-height:1.3; margin:0; }
+      a{ color:var(--teal); }
+
+      /* ---------- Hero ---------- */
+      .hero{ min-height:100vh; min-height:100svh; display:flex; flex-direction:column; justify-content:center; padding:48px 0 36px; }
+      .hero .kicker{ font-size:13px; letter-spacing:.22em; color:var(--teal); font-weight:700; }
+      .hero h1{ font-size:clamp(30px,5.4vw,46px); font-weight:900; margin:10px 0 12px; letter-spacing:.01em; }
+      .hero .lede{ font-size:clamp(15px,2.2vw,18px); color:var(--ink2); max-width:820px; margin:0; }
+      .hero .lede b{ color:var(--ink); }
+      .verdict{ margin-top:26px; background:var(--panel); border:1px solid var(--line); border-top:4px solid var(--amber);
+        border-radius:10px; padding:18px 20px; box-shadow:var(--shadow); }
+      .verdict h2{ font-size:16px; margin-bottom:8px; }
+      .verdict p{ margin:0; color:var(--ink2); font-size:14.5px; }
+      .verdict p b{ color:var(--ink); }
+      .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:14px; }
+      .stat{ background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px; box-shadow:var(--shadow); }
+      .stat .num{ font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; font-size:24px; font-weight:900; color:var(--navy); line-height:1.15; }
+      .stat .lab{ font-size:12.5px; color:var(--ink3); margin-top:4px; line-height:1.5; }
+      .tiers{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:12px; }
+      .tierbox{ border:1px solid var(--line); border-radius:10px; padding:13px 15px; background:var(--panel2); }
+      .tierbox .t{ font-weight:900; font-size:13.5px; margin-bottom:4px; }
+      .tierbox p{ margin:0; font-size:12.8px; color:var(--ink2); line-height:1.55; }
+      .t1{ border-top:3px solid var(--red); } .t2{ border-top:3px solid var(--navy); }
+      .t3{ border-top:3px solid var(--teal); } .t4{ border-top:3px solid var(--ink3); }
+
+      /* ---------- Section heads & nav ---------- */
+      .sec-head{ margin:64px 0 6px; display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
+      .sec-head h2{ font-size:clamp(23px,3.6vw,30px); font-weight:900; }
+      .sec-head .sub{ color:var(--ink3); font-size:13.5px; }
+      .sec-rule{ height:2px; background:var(--ink); opacity:.85; margin:10px 0 22px; }
+      .topnav{ position:sticky; top:0; z-index:60; background:var(--bg); background:color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter:blur(10px); border-bottom:1px solid var(--line); margin:26px -20px 0; padding:8px 20px; }
+      .topnav .row{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+      .topnav a{ color:var(--ink2); text-decoration:none; font-size:13.5px; font-weight:700; padding:8px 12px; border-radius:8px; }
+      .topnav a:hover{ background:var(--chip-bg); color:var(--ink); }
+
+      /* ---------- Filter chips ---------- */
+      .filters{ display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 6px; }
+      .fchip{ border:1px solid var(--line2); background:var(--panel); color:var(--ink2); border-radius:999px;
+        padding:8px 15px; font-size:13.5px; font-weight:700; cursor:pointer; font-family:inherit; min-height:44px; }
+      .fchip:hover{ border-color:var(--teal); color:var(--teal); }
+      .fchip.on{ background:var(--navy); border-color:var(--navy); color:#fff; }
+      @media (prefers-color-scheme: dark){ .fchip.on{ color:#0d141d; background:var(--navy); } }
+      .fchip .dot{ display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; vertical-align:1px; }
+      .toolbar{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:10px; }
+      .toolbar button{ border:1px solid var(--line2); background:var(--panel); color:var(--ink2); border-radius:8px;
+        padding:7px 13px; font-size:13px; font-weight:700; cursor:pointer; font-family:inherit; min-height:44px; }
+      .toolbar button:hover{ color:var(--teal); border-color:var(--teal); }
+      .toolbar input[type="search"]{ border:1px solid var(--line2); background:var(--panel); color:var(--ink); border-radius:8px;
+        padding:7px 12px; font-size:13.5px; font-family:inherit; min-height:44px; min-width:210px; }
+
+      /* category colors */
+      .c-math{ --cat:#b3372c; } .c-phys{ --cat:#7a4fa3; } .c-info{ --cat:#1d6fb8; }
+      .c-sci{ --cat:#0e7a6d; } .c-robot{ --cat:#b45f13; } .c-lang{ --cat:#856a0e; }
+      .c-art{ --cat:#a82f63; } .c-policy{ --cat:#43566b; }
+      .catdot{ background:var(--cat,#888); }
+      .catchip{ display:inline-flex; align-items:center; gap:5px; font-size:11.5px; font-weight:700; color:var(--cat);
+        background:var(--chip-bg); background:color-mix(in srgb, var(--cat) 10%, var(--panel)); border:1px solid var(--line2); border:1px solid color-mix(in srgb, var(--cat) 35%, var(--panel));
+        border-radius:999px; padding:2px 9px; white-space:nowrap; }
+
+      /* ---------- Fishbone timeline ---------- */
+      .timeline{ position:relative; margin-top:30px; }
+      .timeline::before{ content:""; position:absolute; top:6px; bottom:6px; left:50%; width:3px; margin-left:-1.5px;
+        background:var(--spine); border-radius:2px; opacity:.9; }
+      .grade{ position:relative; display:grid; grid-template-columns:1fr 76px 1fr; align-items:start; margin-bottom:30px; }
+      .grade .node{ grid-column:2; display:flex; flex-direction:column; align-items:center; position:relative; z-index:2; padding-top:4px; }
+      .grade .node .ball{ width:52px; height:52px; border-radius:50%; background:var(--navy); color:#fff;
+        display:flex; align-items:center; justify-content:center; text-align:center;
+        font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; font-weight:900; font-size:14.5px; line-height:1.2;
+        border:3px solid var(--bg); box-shadow:0 0 0 2px var(--spine); padding:4px; }
+      @media (prefers-color-scheme: dark){ .grade .node .ball{ color:#0d141d; } }
+      .grade .node .age{ font-size:11.5px; color:var(--ink3); margin-top:6px; white-space:nowrap; }
+      .grade .side-note{ align-self:center; color:var(--ink3); font-size:13px; line-height:1.6; }
+      .grade.left .side-note{ grid-column:3; padding-left:6px; }
+      .grade.right .side-note{ grid-column:1; text-align:right; padding-right:6px; }
+      .grade .side-note .stage{ display:block; font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; font-weight:700; color:var(--ink2); font-size:15px; margin-bottom:2px; }
+      .gcard{ background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); overflow:hidden; }
+      .grade.left .gcard{ grid-column:1; } .grade.right .gcard{ grid-column:3; }
+      .gcard::before{ content:""; position:absolute; top:30px; width:38px; height:2px; background:var(--line2); }
+      .grade.left .gcard::before{ right:calc(50% + 38px); display:none; }
+      .ghead{ width:100%; display:flex; align-items:center; gap:10px; background:var(--panel2); border:0; border-bottom:1px solid var(--line);
+        padding:12px 16px; cursor:pointer; font-family:inherit; text-align:left; color:var(--ink); min-height:48px; }
+      .ghead .gname{ font-size:17px; font-weight:900; font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; }
+      .ghead .stage-tag{ font-size:11.5px; font-weight:700; color:var(--teal); border:1px solid var(--teal); border-radius:999px; padding:1px 9px; white-space:nowrap; }
+      .ghead .chev{ margin-left:auto; color:var(--ink3); font-size:13px; transition:transform .2s; }
+      .grade.closed .ghead .chev{ transform:rotate(-90deg); }
+      .grade.closed .gbody{ display:none; }
+      .gbody{ padding:6px 16px 12px; }
+      .item{ padding:12px 0 10px; border-bottom:1px dashed var(--line); }
+      .item:last-child{ border-bottom:0; }
+      .item.dim{ opacity:.28; }
+      .item h4{ margin:0 0 3px; font-size:15px; font-weight:900; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+      .item .phase{ font-size:12.5px; color:var(--teal); font-weight:700; margin:0 0 4px; }
+      .item p.desc{ margin:0 0 6px; font-size:13.8px; color:var(--ink2); }
+      .kv{ list-style:none; margin:0; padding:0; font-size:13.3px; }
+      .kv li{ margin:3px 0; padding-left:0; color:var(--ink2); }
+      .kv b{ color:var(--ink); font-weight:700; margin-right:6px; }
+      .kv li.gate{ background:var(--chip-bg); background:color-mix(in srgb, var(--amber) 9%, var(--panel)); border:1px solid var(--line2); border:1px solid color-mix(in srgb, var(--amber) 30%, var(--panel));
+        border-radius:8px; padding:6px 10px; margin-top:7px; }
+      .kv li.gate b{ color:var(--amber); }
+      .kv li.warn b{ color:var(--red); }
+
+      /* ---------- Cert cards ---------- */
+      .compare-box{ background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow);
+        padding:18px 20px; margin:18px 0 22px; display:none; }
+      .compare-box.show{ display:block; }
+      .compare-box h3{ font-size:16px; margin-bottom:4px; }
+      .compare-box .hint{ font-size:12.8px; color:var(--ink3); margin:0 0 8px; }
+      .compare-flex{ display:flex; gap:24px; flex-wrap:wrap; align-items:flex-start; }
+      .legend{ font-size:13.5px; }
+      .legend div{ margin:5px 0; display:flex; align-items:center; gap:8px; }
+      .legend .sw{ width:14px; height:14px; border-radius:4px; display:inline-block; }
+      .certgrid{ display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+      .cert{ background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); overflow:hidden; }
+      .cert.hidden{ display:none; }
+      .cert .chead{ padding:16px 18px 0; }
+      .cert h3{ font-size:17.5px; font-weight:900; display:flex; gap:8px; align-items:flex-start; flex-wrap:wrap; }
+      .badge{ font-size:11px; font-weight:700; border-radius:999px; padding:2px 9px; white-space:nowrap; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+      .badge.wl-yes{ background:var(--chip-bg); background:color-mix(in srgb, var(--teal) 12%, var(--panel)); color:var(--teal); border:1px solid var(--teal); border:1px solid color-mix(in srgb, var(--teal) 40%, var(--panel)); }
+      .badge.wl-no{ background:var(--chip-bg); color:var(--ink3); border:1px solid var(--line); }
+      .badge.wl-city{ background:var(--chip-bg); background:color-mix(in srgb, var(--navy) 10%, var(--panel)); color:var(--navy); border:1px solid var(--navy); border:1px solid color-mix(in srgb, var(--navy) 35%, var(--panel)); }
+      .badge.wl-bad{ background:var(--chip-bg); background:color-mix(in srgb, var(--red) 10%, var(--panel)); color:var(--red); border:1px solid var(--red); border:1px solid color-mix(in srgb, var(--red) 40%, var(--panel)); }
+      .cert .meta{ padding:10px 18px 0; font-size:13.3px; color:var(--ink2); }
+      .cert .meta div{ margin:2px 0; }
+      .cert .meta b{ color:var(--ink); }
+      .cert .mid{ display:flex; gap:8px; padding:12px 18px 4px; align-items:flex-start; }
+      .cert .radar-wrap{ flex:0 0 auto; text-align:center; }
+      .cert .radar-cap{ font-size:11px; color:var(--ink3); margin-top:2px; }
+      .cert .side{ flex:1; min-width:150px; }
+      .stars{ font-size:16px; letter-spacing:2px; color:var(--gold); line-height:1.2; }
+      .stars .off{ color:var(--line2); }
+      .diff-lab{ font-size:12px; color:var(--ink3); margin-bottom:8px; }
+      .dims{ font-size:12.8px; color:var(--ink2); }
+      .dims div{ display:flex; align-items:center; gap:7px; margin:3px 0; }
+      .dims .bar{ flex:1; height:6px; background:var(--bg2); border-radius:3px; overflow:hidden; min-width:56px; }
+      .dims .bar i{ display:block; height:100%; background:var(--teal); border-radius:3px; }
+      .dims .v{ font-weight:700; color:var(--ink); width:14px; text-align:right; }
+      .cert .use{ margin:10px 18px 0; font-size:13.3px; background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:9px 12px; color:var(--ink2); }
+      .cert .use b{ color:var(--ink); }
+      .cert .cfoot{ display:flex; gap:8px; padding:12px 18px 16px; flex-wrap:wrap; align-items:center; }
+      .cert .toggle{ border:1px solid var(--line2); background:var(--panel); color:var(--ink); border-radius:8px; padding:7px 13px;
+        font-size:13px; font-weight:700; cursor:pointer; font-family:inherit; min-height:44px; }
+      .cert .toggle:hover{ border-color:var(--teal); color:var(--teal); }
+      .cert label.cmp{ display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:700; color:var(--ink2);
+        cursor:pointer; padding:8px 10px; border-radius:8px; border:1px dashed var(--line2); min-height:44px; }
+      .cert label.cmp input{ width:17px; height:17px; accent-color:var(--navy); }
+      .rounds{ display:none; padding:2px 18px 16px; }
+      .cert.open .rounds{ display:block; }
+      .rounds h4{ font-size:13px; letter-spacing:.08em; color:var(--ink3); margin:8px 0 10px; }
+      .round{ position:relative; padding:0 0 12px 20px; border-left:2px solid var(--line); margin-left:5px; }
+      .round:last-child{ padding-bottom:2px; }
+      .round::before{ content:""; position:absolute; left:-6px; top:5px; width:10px; height:10px; border-radius:50%;
+        background:var(--panel); border:2.5px solid var(--teal); }
+      .round .rn{ font-weight:900; font-size:14px; }
+      .round .rt{ font-size:12.5px; color:var(--amber); font-weight:700; margin-left:8px; }
+      .round p{ margin:2px 0 0; font-size:13.3px; color:var(--ink2); }
+      .round p b{ color:var(--ink); }
+      .cert .cnote{ padding:0 18px 14px; font-size:13px; color:var(--ink2); }
+      .cert .cnote b{ color:var(--red); }
+
+      /* ---------- 普娃分层 ---------- */
+      .lvl-intro{ background:var(--panel); border:1px solid var(--line); border-top:4px solid var(--teal);
+        border-radius:10px; padding:16px 20px; box-shadow:var(--shadow); margin-bottom:14px; }
+      .lvl-intro p{ margin:0; color:var(--ink2); font-size:14.5px; }
+      .lvl-intro p b{ color:var(--ink); }
+      .lvlgrid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+      .lvl{ background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); padding:16px 18px; }
+      .lvl h3{ font-size:16.5px; margin-bottom:3px; }
+      .lvl .who{ font-size:12.8px; color:var(--ink3); margin:0 0 9px; }
+      .lvl ul{ margin:0; padding-left:18px; font-size:13.5px; color:var(--ink2); }
+      .lvl ul li{ margin:5px 0; }
+      .lvl ul li b{ color:var(--ink); }
+      .lvl-top{ border-top:4px solid var(--red); } .lvl-mid{ border-top:4px solid var(--navy); } .lvl-base{ border-top:4px solid var(--teal); }
+      .plist{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:12px; }
+      .pgroup{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:15px 18px; box-shadow:var(--shadow); }
+      .pgroup h3{ font-size:15px; margin-bottom:6px; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; font-weight:900; }
+      .pgroup ul{ margin:0; padding-left:18px; font-size:13.5px; color:var(--ink2); }
+      .pgroup li{ margin:4px 0; }
+      .pgroup li b{ color:var(--ink); }
+      .rankbox{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; box-shadow:var(--shadow); margin-top:12px; }
+      .rankbox ol{ margin:8px 0 0; padding-left:22px; color:var(--ink2); font-size:14px; }
+      .rankbox ol li{ margin:6px 0; }
+      .rankbox ol li b{ color:var(--ink); }
+      .rankbox p{ font-size:13.8px; color:var(--ink2); margin:12px 0 0; }
+      .rankbox p b{ color:var(--ink); }
+      .subhead{ font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; font-size:19px; font-weight:900; margin:30px 0 4px; }
+      .subhead-note{ font-size:13px; color:var(--ink3); margin:0 0 12px; }
+
+      /* ---------- 六方视角 ---------- */
+      .view-intro{ background:var(--panel); border:1px solid var(--line); border-top:4px solid var(--amber);
+        border-radius:10px; padding:16px 20px; box-shadow:var(--shadow); margin-bottom:14px; }
+      .view-intro p{ margin:0; color:var(--ink2); font-size:14.5px; }
+      .view-intro p b{ color:var(--ink); }
+      .view-intro p + p{ margin-top:8px; }
+      .viewgrid{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+      .viewcard{ background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); padding:16px 18px 14px; display:flex; flex-direction:column; }
+      .viewcard .vhead{ display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:2px; }
+      .viewcard h3{ font-size:17px; }
+      .viewcard .vtag{ font-size:11.5px; font-weight:700; border-radius:999px; padding:2px 9px; white-space:nowrap; }
+      .vtag-gov{ background:var(--chip-bg); background:color-mix(in srgb, var(--navy) 10%, var(--panel)); color:var(--navy); border:1px solid var(--navy); border:1px solid color-mix(in srgb, var(--navy) 35%, var(--panel)); }
+      .vtag-org{ background:var(--chip-bg); background:color-mix(in srgb, var(--teal) 11%, var(--panel)); color:var(--teal); border:1px solid var(--teal); border:1px solid color-mix(in srgb, var(--teal) 38%, var(--panel)); }
+      .vtag-sch{ background:var(--chip-bg); background:color-mix(in srgb, var(--gold) 12%, var(--panel)); color:var(--gold); border:1px solid var(--gold); border:1px solid color-mix(in srgb, var(--gold) 38%, var(--panel)); }
+      .vtag-train{ background:var(--chip-bg); background:color-mix(in srgb, var(--red) 10%, var(--panel)); color:var(--red); border:1px solid var(--red); border:1px solid color-mix(in srgb, var(--red) 38%, var(--panel)); }
+      .vtag-par{ background:var(--chip-bg); background:color-mix(in srgb, var(--amber) 11%, var(--panel)); color:var(--amber); border:1px solid var(--amber); border:1px solid color-mix(in srgb, var(--amber) 38%, var(--panel)); }
+      .vtag-stu{ background:var(--chip-bg); color:var(--ink2); border:1px solid var(--line); }
+      .viewcard .vline{ font-size:14px; font-weight:700; color:var(--ink); margin:6px 0 8px; line-height:1.55; }
+      .viewcard ul{ margin:0; padding-left:18px; font-size:13.5px; color:var(--ink2); }
+      .viewcard ul li{ margin:5px 0; }
+      .viewcard ul li b{ color:var(--ink); }
+      .viewcard blockquote{ margin:10px 0 0; padding:9px 12px; background:var(--panel2); border:1px solid var(--line); border-radius:8px;
+        font-size:13.3px; color:var(--ink2); line-height:1.6; }
+      .viewcard blockquote b{ color:var(--ink); }
+      .viewcard .vsrc{ font-size:12px; color:var(--ink3); margin-top:8px; }
+      .view-concl{ background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:10px;
+        padding:15px 18px; box-shadow:var(--shadow); margin-top:12px; }
+      .view-concl p{ margin:0; font-size:14px; color:var(--ink2); }
+      .view-concl p b{ color:var(--ink); }
+      .view-concl p + p{ margin-top:7px; }
+
+      /* ---------- Tables / lists ---------- */
+      .ptable{ width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:var(--shadow); }
+      .ptable th,.ptable td{ text-align:left; padding:12px 14px; font-size:13.8px; vertical-align:top; border-bottom:1px solid var(--line); }
+      .ptable th{ background:var(--panel2); font-size:13px; color:var(--ink2); }
+      .ptable tr:last-child td{ border-bottom:0; }
+      .ptable td b{ color:var(--ink); }
+      .ptable td{ color:var(--ink2); }
+      .tag-no{ color:var(--red); font-weight:900; } .tag-yes{ color:var(--teal); font-weight:900; } .tag-mid{ color:var(--amber); font-weight:900; }
+      .pitfalls{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+      .pit{ background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--red); border-radius:10px; padding:14px 16px; box-shadow:var(--shadow); }
+      .pit h3{ font-size:15px; margin-bottom:5px; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; font-weight:900; }
+      .pit p{ margin:0; font-size:13.5px; color:var(--ink2); }
+      .openq{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; box-shadow:var(--shadow); }
+      .openq ul{ margin:6px 0 0; padding-left:20px; color:var(--ink2); font-size:13.8px; }
+      .openq li{ margin:4px 0; }
+      .sources{ font-size:13px; color:var(--ink3); line-height:1.9; }
+      .sources b{ color:var(--ink2); }
+      footer{ margin-top:56px; border-top:1px solid var(--line); padding-top:18px; font-size:12.5px; color:var(--ink3); }
+
+      /* ---------- 新增组件（结论框 / 学生入口 / 术语与实操标注） ---------- */
+      .oneline{ margin-top:12px; background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--teal);
+        border-radius:10px; padding:13px 18px; box-shadow:var(--shadow); font-size:14.5px; color:var(--ink2); }
+      .oneline b{ color:var(--ink); }
+      .oneline .ol-t{ font-weight:900; color:var(--teal); margin-right:8px; }
+      .kidbox{ margin-top:12px; background:var(--panel); border:1.5px dashed var(--teal); border-radius:10px;
+        padding:13px 18px; font-size:14.5px; color:var(--ink2); }
+      .kidbox .kt{ font-weight:900; color:var(--teal); display:block; margin-bottom:4px; font-size:15px; }
+      .kidbox p{ margin:0 0 6px; }
+      .kidbox p:last-child{ margin-bottom:0; }
+      .docno{ font-size:.88em; color:var(--ink3); font-weight:400; }
+      .gtag{ display:inline-block; font-size:11.5px; font-weight:700; color:var(--teal); border:1px solid var(--teal);
+        border-radius:999px; padding:0 8px; margin-left:6px; white-space:nowrap; vertical-align:1px; }
+      .gtag.later{ color:var(--amber); border-color:var(--amber); }
+      .how{ display:block; font-size:12.5px; color:var(--ink3); margin-top:2px; }
+      .debunk{ margin:10px 0 0; padding:9px 12px; border:1.5px solid var(--red); border-radius:8px;
+        font-size:13.3px; color:var(--ink2); line-height:1.6; background:var(--panel); }
+      .debunk b{ color:var(--red); }
+      .tdetails summary{ cursor:pointer; font-weight:700; font-size:13.5px; color:var(--teal); padding:10px 4px; }
+      .noscript-note{ margin:18px 0 0; padding:12px 16px; border:1px solid var(--amber); border-radius:10px;
+        background:var(--panel); font-size:14px; color:var(--ink2); }
+      .ptable caption{ text-align:left; font-size:13px; color:var(--ink3); padding:0 0 8px; caption-side:top; }
+
+      /* ---------- 渐进式披露：默认只看重点，点开看详情 ---------- */
+      .browsebar{ margin-top:14px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; background:var(--panel);
+        border:1px solid var(--line); border-radius:10px; padding:10px 14px; box-shadow:var(--shadow); }
+      .browsebar .bb-t{ font-size:13.5px; font-weight:700; color:var(--ink2); }
+      .browsebar button{ border:1px solid var(--line2); background:var(--panel); color:var(--ink2); border-radius:8px;
+        padding:7px 13px; font-size:13px; font-weight:700; cursor:pointer; font-family:inherit; min-height:44px; }
+      .browsebar button:hover{ color:var(--teal); border-color:var(--teal); }
+      .expandable{ display:none; }
+      .expandable.open{ display:block; }
+      .toggle-more{ display:inline-flex; align-items:center; gap:6px; margin-top:10px; border:1px solid var(--line2);
+        background:var(--panel); color:var(--teal); border-radius:8px; padding:7px 13px; font-size:13px; font-weight:700;
+        cursor:pointer; font-family:inherit; min-height:44px; }
+      .toggle-more:hover{ border-color:var(--teal); }
+      .toggle-more .tm-chev{ transition:transform .2s; font-size:12px; }
+      .toggle-more[aria-expanded="true"] .tm-chev{ transform:rotate(180deg); }
+      .peek{ font-size:14.5px; color:var(--ink2); margin:0; }
+      .peek b{ color:var(--ink); }
+      /* 普娃清单：分组默认收起 */
+      .pgroup .pg-head{ width:100%; display:flex; align-items:center; gap:10px; background:none; border:0; padding:0;
+        cursor:pointer; font-family:inherit; text-align:left; color:var(--ink); min-height:44px; }
+      .pgroup .pg-head h3{ margin:0; }
+      .pgroup .pg-count{ margin-left:auto; font-size:12px; font-weight:700; color:var(--teal); border:1px solid var(--teal);
+        border-radius:999px; padding:1px 9px; white-space:nowrap; }
+      .pgroup .pg-chev{ color:var(--ink3); font-size:13px; transition:transform .2s; }
+      .pgroup.open .pg-chev{ transform:rotate(180deg); }
+      .pgroup ul.expandable.open{ margin-top:8px; }
+      /* 六方视角：卡片默认只显示立场 */
+      .viewcard .toggle-more{ margin-top:auto; align-self:flex-start; }
+      .viewcard .expandable.open{ margin-top:4px; }
+      /* 政策速览条 */
+      .policy-peek{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:14px; }
+      .policy-peek .pp{ background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px; box-shadow:var(--shadow); }
+      .policy-peek .pp .pp-t{ font-weight:900; font-size:14px; margin-bottom:3px; }
+      .policy-peek .pp p{ margin:0; font-size:13px; color:var(--ink2); line-height:1.55; }
+      .policy-peek .pp p b{ color:var(--ink); }
+      @media (max-width:900px){ .policy-peek{ grid-template-columns:repeat(2,1fr); } }
+      @media (max-width:560px){ .policy-peek{ grid-template-columns:1fr; } }
+      /* 证书：默认只显示前 6 张 */
+      .cert.overflow-hidden-card{ display:none; }
+      .showmore-wrap{ text-align:center; margin-top:16px; }
+      .showmore-wrap button{ border:1px solid var(--navy); background:var(--navy); color:#fff; border-radius:8px;
+        padding:10px 22px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; min-height:44px; }
+      @media (prefers-color-scheme: dark){ .showmore-wrap button{ color:#0d141d; } }
+
+      @media (max-width:900px){
+        .stats,.tiers{ grid-template-columns:repeat(2,1fr); }
+        .certgrid,.pitfalls,.lvlgrid,.plist,.viewgrid{ grid-template-columns:1fr; }
+      }
+      @media (max-width:760px){
+        .timeline::before{ left:26px; }
+        .grade{ grid-template-columns:52px 1fr; margin-bottom:22px; }
+        .grade .node{ grid-column:1; }
+        .grade .node .ball{ width:46px; height:46px; font-size:12.5px; }
+        .grade .node .age{ font-size:10.5px; margin-top:4px; white-space:normal; text-align:center; line-height:1.35; }
+        .grade.left .gcard,.grade.right .gcard{ grid-column:2; grid-row:1; }
+        .grade .side-note{ display:block; grid-column:2; grid-row:2; margin-top:10px; padding:10px 14px; background:var(--panel2);
+          border:1px solid var(--line); border-radius:10px; text-align:left; }
+        .grade.left .side-note{ grid-column:2; padding-left:14px; }
+        .grade.right .side-note{ grid-column:2; text-align:left; padding-right:14px; }
+        .ptable thead{ display:none; }
+        .ptable tr{ display:block; border-bottom:1px solid var(--line); padding:8px 0; }
+        .ptable td{ display:block; border-bottom:0; padding:5px 14px; }
+        .ptable td:first-child{ font-size:15px; }
+        .ptable td:not(:first-child)::before{ content:attr(data-label); display:block; font-size:11.5px; font-weight:700; color:var(--ink3); margin-bottom:1px; }
+      }
+      @media (max-width:560px){
+        .cert .mid{ flex-direction:column; align-items:center; }
+        .cert .side{ width:100%; }
+        .cert .radar-wrap{ margin:0 auto; }
+      }
+      @media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } *{ transition:none !important; } }
+      @media print{
+        .hero{ min-height:0; padding:12px 0; }
+        .topnav,.filters,.toolbar,.compare-box,.cert .cfoot,.noscript-note{ display:none !important; }
+        body{ background:#fff; font-size:13px; }
+        .wrap{ max-width:none; padding:0 8px 20px; }
+        .grade.closed .gbody{ display:block !important; }
+        .cert .rounds{ display:block !important; }
+        .expandable{ display:block !important; }
+        .toggle-more,.browsebar,.showmore-wrap{ display:none !important; }
+        .cert.overflow-hidden-card{ display:block !important; }
+        .cert,.lvl,.pgroup,.viewcard,.pit,.gcard{ break-inside:avoid; box-shadow:none; }
+        .sec-head{ margin-top:28px; }
+      }
+    
+/* ================= 滚动叙事（B 方向）新增样式 ================= */
+.scrollcue{ margin-top:20px; font-size:13.5px; color:var(--ink3); }
+.scrollcue a{ font-weight:700; }
+.scrolly{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:clamp(24px,4vw,56px); align-items:start; margin-top:6px; }
+.scrolly .viz{ position:sticky; top:78px; }
+.viz-panel{ background:var(--panel); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow); padding:12px 14px; }
+.viz-cap{ font-size:12.5px; color:var(--ink3); margin:10px 2px 0; text-align:center; line-height:1.55; }
+.scrolly .steps{ display:flex; flex-direction:column; }
+.step{ min-height:64vh; display:flex; align-items:center; padding:16px 0; }
+.step-card{ background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); padding:20px 22px; opacity:.36; transition:opacity .45s ease, border-color .45s ease; width:100%; }
+.step.active .step-card{ opacity:1; border-color:var(--teal); }
+.step-card .step-k{ font-size:12.5px; font-weight:700; color:var(--teal); margin-bottom:5px; }
+.step-card h3{ font-size:19px; margin-bottom:7px; }
+.step-card p{ margin:0; color:var(--ink2); font-size:14.5px; }
+.step-card p b{ color:var(--ink); }
+.step-card p + p{ margin-top:8px; }
+
+/* 第一幕：三层金字塔 */
+.pyr{ display:flex; flex-direction:column; align-items:center; gap:8px; padding:16px 6px 10px; }
+.pyr-layer{ text-align:center; border:1.5px solid var(--line2); background:var(--panel2); border-radius:8px; padding:13px 12px; opacity:.42; transition:opacity .45s ease, border-color .45s ease, background .45s ease; }
+.pyr-top{ width:52%; } .pyr-mid{ width:76%; } .pyr-base{ width:100%; }
+.pyr-layer .pl-t{ font-size:12.5px; font-weight:700; color:var(--ink3); }
+.pyr-layer .pl-n{ font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; font-size:25px; font-weight:900; color:var(--ink2); line-height:1.25; margin:2px 0; }
+.pyr-layer .pl-d{ font-size:12.3px; color:var(--ink3); line-height:1.5; }
+.pyr-layer.active{ opacity:1; border-color:var(--teal); background:var(--panel); background:color-mix(in srgb, var(--teal) 7%, var(--panel)); }
+.pyr-layer.active .pl-t{ color:var(--teal); }
+.pyr-layer.active .pl-n{ color:var(--ink); }
+.pyr-layer.active .pl-d{ color:var(--ink2); }
+
+/* 第二幕：升学通道链 */
+.chain{ padding:14px 8px 4px; }
+.chain-node{ display:flex; gap:14px; align-items:flex-start; position:relative; padding-bottom:24px; opacity:.38; transition:opacity .45s ease; }
+.chain-node:last-child{ padding-bottom:6px; }
+.chain-node::before{ content:""; position:absolute; left:7px; top:22px; bottom:2px; width:2px; background:var(--line); }
+.chain-node:last-child::before{ display:none; }
+.chain-node .cn-dot{ flex:0 0 auto; width:16px; height:16px; border-radius:50%; border:3px solid var(--line2); background:var(--panel); margin-top:3px; position:relative; z-index:1; transition:border-color .45s ease, background .45s ease; }
+.chain-node .cn-t{ font-weight:900; font-size:16px; font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; display:flex; align-items:center; gap:9px; flex-wrap:wrap; }
+.cn-status{ font-size:11.5px; font-weight:700; border:1px solid var(--line2); color:var(--ink3); border-radius:999px; padding:1px 9px; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+.chain-node .cn-d{ margin:3px 0 0; font-size:13px; color:var(--ink3); }
+.chain-node.active{ opacity:1; }
+.chain-node.active .cn-dot{ border-color:var(--teal); background:var(--teal); }
+.chain-node.active .cn-status{ color:var(--teal); border-color:var(--teal); }
+.chain-node.active .cn-d{ color:var(--ink2); }
+
+/* 第三幕：年级脊柱 */
+.spineviz{ display:flex; flex-direction:column; padding:8px 4px; }
+.sv-row{ display:flex; align-items:center; gap:11px; padding:5px 10px; border-radius:8px; opacity:.34; transition:opacity .4s ease, background .4s ease; }
+.sv-row .sv-dot{ flex:0 0 auto; width:11px; height:11px; border-radius:50%; background:var(--line2); transition:background .4s ease; }
+.sv-row .sv-g{ font-weight:900; font-size:14.5px; width:52px; flex:0 0 auto; }
+.sv-row .sv-s{ font-size:12.5px; color:var(--ink3); }
+.sv-row.active{ opacity:1; background:var(--chip-bg); }
+.sv-row.active .sv-dot{ background:var(--teal); }
+
+/* 第五幕：六方点亮表 */
+.partyviz{ display:flex; flex-direction:column; padding:6px 4px; }
+.pv-row{ display:flex; align-items:baseline; gap:11px; padding:9px 10px; border-radius:8px; opacity:.36; transition:opacity .4s ease, background .4s ease; }
+.pv-row .pv-name{ font-weight:900; font-size:15.5px; font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; flex:0 0 auto; }
+.pv-row .pv-tag{ font-size:12.3px; color:var(--ink3); }
+.pv-row.active{ opacity:1; background:var(--chip-bg); }
+.pv-row.active .pv-name{ color:var(--teal); }
+
+/* 第四幕：证书极简行 */
+.certgrid{ grid-template-columns:1fr; max-width:900px; }
+.cert{ padding:0; }
+.crow{ display:flex; align-items:center; gap:14px; padding:12px 18px; }
+.crow-toggle{ flex:1 1 auto; min-width:0; background:none; border:0; text-align:left; cursor:pointer; font-family:inherit; color:var(--ink); display:flex; flex-direction:column; gap:2px; padding:6px 0; }
+.crow-name{ font-weight:900; font-size:16.5px; font-family:"Songti SC","STSongti","STSong","Noto Serif CJK SC","SimSun",serif; line-height:1.35; }
+.crow-line{ font-size:13px; color:var(--ink2); line-height:1.5; }
+.crow-side{ flex:0 0 auto; text-align:right; }
+.crow-diff{ display:block; font-size:11.5px; color:var(--ink3); margin-top:2px; }
+.cert .crow label.cmp{ flex:0 0 auto; }
+.cert-body{ display:none; border-top:1px solid var(--line); }
+.cert.open .cert-body{ display:block; }
+.cbadges{ padding:14px 18px 0; display:flex; gap:6px; flex-wrap:wrap; }
+.cert-body .rounds{ display:block; }
+
+@media (max-width:820px){
+  .scrolly{ grid-template-columns:1fr; gap:8px; }
+  .scrolly .viz{ top:60px; z-index:30; background:var(--bg); padding:6px 0 2px; }
+  .viz-panel{ padding:8px 10px; }
+  .viz-cap{ display:none; }
+  .step{ min-height:0; padding:8px 0; }
+  .step-card{ padding:16px 18px; }
+  .pyr{ padding:6px 2px 2px; gap:5px; }
+  .pyr-layer{ padding:7px 8px; }
+  .pyr-layer .pl-n{ font-size:17px; }
+  .pyr-layer .pl-d{ display:none; }
+  .chain{ padding:6px 4px 0; }
+  .chain-node{ padding-bottom:11px; }
+  .chain-node .cn-d{ display:none; }
+  .chain-node .cn-t{ font-size:14.5px; }
+  .spineviz{ flex-direction:row; flex-wrap:wrap; gap:3px; padding:4px 2px; }
+  .sv-row{ padding:3px 8px; gap:6px; }
+  .sv-row .sv-g{ width:auto; font-size:13px; }
+  .sv-row .sv-s{ display:none; }
+  .sv-row .sv-dot{ width:8px; height:8px; }
+  .partyviz{ padding:2px; }
+  .pv-row{ padding:5px 8px; }
+  .pv-row .pv-tag{ display:none; }
+  .pv-row .pv-name{ font-size:14px; }
+  .crow{ flex-wrap:wrap; gap:8px; padding:10px 14px; }
+  .crow-side{ text-align:left; }
+}
+@media (prefers-reduced-motion: reduce){
+  .step-card{ opacity:1 !important; }
+  .pyr-layer,.chain-node,.sv-row,.pv-row{ opacity:1 !important; }
+}
+@media print{
+  .scrolly{ display:block; }
+  .scrolly .viz{ position:static; margin-bottom:14px; }
+  .step{ min-height:0; padding:6px 0; }
+  .step-card{ opacity:1 !important; }
+  .pyr-layer,.chain-node,.sv-row,.pv-row{ opacity:1 !important; }
+  .cert-body{ display:block !important; }
+}
+
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <noscript><div class="noscript-note">提示：本页的鱼骨时间线与证书卡片区需要启用 JavaScript 才能显示；上方结论、分层评估与政策对照为静态内容，可直接阅读。</div></noscript>
+
+      <header class="hero">
+        <div class="kicker">上海 · K12 竞赛规划全景</div>
+        <h1>上海孩子参加比赛，到底图什么？</h1>
+        <p class="lede">一句话结论：<b>证书与升学基本脱钩</b>——小升初、中考都不看竞赛证书，价值在能力与兴趣。真正的分界不在参不参加，而在<b>哪一层算数</b>：塔基人人可及，升学硬作用只属于塔尖约 0.15% 的人。下面分五幕讲清：分层、升学、时间轴、证书库、六方视角。</p>
+        <div class="stats">
+          <div class="stat"><div class="num">47 项</div><div class="lab">教育部 2025—2028 学年全国性竞赛白名单（白名单＝教育部公布的面向中小学生的全国性竞赛名单；自然科学 22 + 人文综合 12 + 艺术体育 13），公益零收费</div></div>
+          <div class="stat"><div class="num">0 分</div><div class="lab">竞赛证书在小升初录取与中考中的加分值——政策明文不得作为招生入学依据</div></div>
+          <div class="stat"><div class="num">银牌+</div><div class="lab">强基计划破格入围门槛：五大学科奥赛全国决赛二等奖及以上，限对应专业</div></div>
+          <div class="stat"><div class="num">12 周岁</div><div class="lab">两道年龄 Gate：CSP 认证须满 12 周岁；青创赛参赛下限 12 岁</div></div>
+        </div>
+        <p class="scrollcue">每一幕都是左边一张图、右边几步话，滚动着看；想查细节，每一幕后面附了完整数据与原文依据。<a href="#levels">从第一幕开始 ↓</a></p>
+      </header>
+      <nav class="topnav"><div class="row">
+        <a href="#levels">第一幕 · 分层</a>
+        <a href="#policy">第二幕 · 升学</a>
+        <a href="#timeline">第三幕 · 时间轴</a>
+        <a href="#certs">第四幕 · 证书库</a>
+        <a href="#views">第五幕 · 六方视角</a>
+        <a href="#pitfalls">避坑清单</a>
+        <a href="#openq">未核实事项</a>
+      </div></nav>
+
+      <!-- ================= 第一幕 · 分层 ================= -->
+      <div class="sec-head" id="levels"><h2>第一幕 · 分层：一场比赛，金字塔有三层</h2><span class="sub">同一场比赛是金字塔——塔尖和塔基是两个世界。分层依据 2026 年 12 月 2 日扩围复核的参赛规模、获奖率与备赛成本数据。</span></div>
+      <div class="sec-rule"></div>
+      <div class="scrolly" data-scrolly>
+        <div class="viz"><div class="viz-panel">
+          <div class="pyr">
+            <div class="pyr-layer pyr-top" data-viz="top"><div class="pl-t">塔尖 · 第一层</div><div class="pl-n">约 0.15%</div><div class="pl-d">上海数学 + 物理省一约 156 人 / 年 · 强基破格全国约 800 人量级</div></div>
+            <div class="pyr-layer pyr-mid" data-viz="mid"><div class="pl-t">进阶 · 第二层</div><div class="pl-n">市级奖项</div><div class="pl-d">CSP 一等率约 5.8% · 明日科技之星全市约 1100 人 / 年</div></div>
+            <div class="pyr-layer pyr-base" data-viz="base"><div class="pl-t">塔基 · 第三层</div><div class="pl-n">获奖率 30–40%</div><div class="pl-d">雏鹰杯约 30% · 青创赛约 40% · NEPTS 约 40%</div></div>
+          </div>
+        </div><p class="viz-cap">同一座金字塔，从下往上读：越往上，人越少、练得越久；升学硬作用只在塔尖。</p></div>
+        <div class="steps">
+          <div class="step" data-set="base"><div class="step-card">
+            <div class="step-k">第 1 步 · 塔基</div>
+            <h3>塔基：认真参加就有收获</h3>
+            <p>获奖率 <b>30–40%</b>：雏鹰杯约 30%、青创赛约 40% 申报者有奖（含优胜奖）、CSP-J 第一轮晋级率 26%–50%、NEPTS 总获奖率约 40%，外研社杯初赛开放报名。普通孩子认真准备 <b>3–6 个月</b>，就能拿到有记录的成绩。</p>
+          </div></div>
+          <div class="step" data-set="mid"><div class="step-card">
+            <div class="step-k">第 2 步 · 进阶</div>
+            <h3>进阶层：认真准备能拿奖</h3>
+            <p>区级、市级奖项在这里：CSP-J/S 一等奖（全国一等率约 5.8%）、青创赛市二 / 三等奖、明日科技之星（全市每年约 1100 人，约占同龄人 0.9%）。需要 <b>1–3 年持续投入 + 老师指导</b>，是大多数认真参赛的孩子能到达的层级。</p>
+          </div></div>
+          <div class="step" data-set="top"><div class="step-card">
+            <div class="step-k">第 3 步 · 塔尖</div>
+            <h3>塔尖：升学硬作用只在这里</h3>
+            <p>上海数学 + 物理省一每年约 <b>156 人</b>，约占同龄人 <b>0.15%</b>；强基破格全国约 800 人量级；国赛金银牌、国家集训队保送清北——都要 <b>2–4 年</b>系统训练。而且记住：<b>省一 ≠ 破格</b>，只有全国决赛银牌及以上才触发。</p>
+          </div></div>
+        </div>
+      </div>
+      <h3 class="subhead">三层明细 · 每层有什么</h3>
+      <p class="subhead-note">滚动叙事里每一步的完整清单——点开每层的"还有 N 项"看全。</p>
+      <div class="lvl-intro">
+        <p><b>这里分的是比赛，不是你。</b>"牛娃用不到、普娃学不明白"——复核结论是<b>对一半：对顶奖成立，对参赛不成立</b>。塔基奖项获奖率 30–40%，普通孩子认真参加，<b>3–6 个月就能拿到有记录的成绩</b>；升学硬作用只属于前 0.1%–1%。</p>
+        <button type="button" class="toggle-more" data-more aria-expanded="false">为什么这样分 <span class="tm-chev">▾</span></button>
+        <div class="expandable">
+          <p style="margin-top:10px">下面按一场比赛要投入多少年、塔尖有多窄来分档，不给孩子贴标签（文中"牛娃 / 普娃"为家长圈俗称，非官方分类）。顶奖确实需要 2–4 年持续投入；但塔基奖项获奖率 30–40%（雏鹰杯约 30%、青创赛约 40% 申报者有奖、NEPTS 40%），普通孩子在学校老师指导下做生活小发明即可参与。真正的分界不在赛事本身，在"哪一层算数"：升学硬作用只属于前 0.1%–1%（上海数学 + 物理省一（＝省级一等奖）每年约 156 人（2022 年口径），占同龄人约 0.15%；强基破格全国约 800 人量级）；综评记录、能力积累、校内荣誉，普通孩子可及。</p>
+        </div>
+      </div>
+      <div class="lvlgrid">
+        <div class="lvl lvl-top">
+          <h3>第一层 · 要练很多年的</h3>
+          <p class="who">无 2–4 年系统训练不可能触及；内部还要再分两档难度</p>
+          <ul>
+            <li><b>五大学科奥赛省一、省队</b>（省队＝从省一中选拔、代表本省参加全国决赛的队伍）：进阶偏上，强校竞赛班系统训练 1–2 年可达——但注意，<b>省一、省队都不触发强基破格</b></li>
+            <li><b>国赛金银牌 / 国家集训队</b>：真·塔尖。只有<b>全国决赛银牌及以上</b>才触发强基破格（记住：<b>省一 ≠ 破格</b>）；国赛前列进国家集训队者直接保送清北</li>
+          </ul>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">本层还有 3 项 <span class="tm-chev">▾</span></button>
+          <div class="expandable"><ul style="margin-top:8px">
+            <li><b>信息学</b> NOIP 省一以上、省选、NOI：NOIP 省一只是省选的门槛，本身没有强基价值；只有 <b>NOI 银牌及以上</b>触发破格、<b>NOI 前 50 名</b>进国家集训队保送。NOIP 上海名额约 327 个，且初中生仅可"体验"，只有高中生能正式参赛</li>
+            <li><b>市级艺术骨干 / 市级优秀体育学生资格</b>：市级学生艺术团优秀团员 + 团龄 2 年以上；体育须市级个人前 5 / 集体前 6 主力或区级第 1</li>
+            <li><b>科创顶奖</b>：青创赛市一等奖、宋庆龄发明奖金奖、雏鹰杯"小院士"</li>
+          </ul></div>
+        </div>
+        <div class="lvl lvl-mid">
+          <h3>第二层 · 认真准备能拿奖的</h3>
+          <p class="who">需 1–3 年持续投入 + 指导</p>
+          <ul>
+            <li><b>CSP-J/S 一等奖</b>（CSP-J/S＝中国计算机学会的青少年信息学编程认证，J 为入门级、S 为提高级）：全国一等率约 5.8%；J 一等约需每周 4–6 小时、300–500 道题、约 2 年。注意须<b>满 12 周岁</b>才能参加认证，小学阶段只能学不能考，可先用 GESP 等级测评衔接</li>
+            <li><b>青创赛市二 / 三等奖</b>；<b>明日科技之星</b>（全市每年约 1100 人获奖，占同龄人约 0.9%）</li>
+          </ul>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">本层还有 2 项 <span class="tm-chev">▾</span></button>
+          <div class="expandable"><ul style="margin-top:8px">
+            <li><b>机器人战队</b>：VEX / FLL 竞赛队需 1–2 年系统训练，取决于学校 / 机构是否有战队</li>
+            <li><b>区级艺术骨干</b>：区级比赛三等奖以上或区级艺术团团龄 2 年；只通向本区高中</li>
+          </ul></div>
+        </div>
+        <div class="lvl lvl-base">
+          <h3>第三层 · 参加就有收获的</h3>
+          <p class="who">认真参加就有真实机会拿到有记录的成绩</p>
+          <ul>
+            <li><b>CSP-J 晋级复赛 / 等级评定</b>：第一轮晋级率 26%–50%，认真学 1 年 C++ 的普通孩子概率不低（同样须满 12 周岁，未满龄先走 GESP 衔接）</li>
+            <li><b>雏鹰杯一般奖项</b>：获奖率约 30%，专题项目可个人自主报名</li>
+          </ul>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">本层还有 3 项 <span class="tm-chev">▾</span></button>
+          <div class="expandable"><ul style="margin-top:8px">
+            <li><b>青创赛优胜奖、少年儿童科学幻想绘画</b>：认真画完就有优胜奖</li>
+            <li><b>外研社杯初赛 / 地区奖</b>（初赛 148 万人开放参加）、<b>NEPTS</b>（官方定位大众测评，获奖率 40%）</li>
+            <li><b>白名单低门槛项目与上海官方全员活动</b>：见下方清单</li>
+          </ul></div>
+        </div>
+      </div>
+
+      <h3 class="subhead">分层的数据依据</h3>
+      <p class="subhead-note">参赛规模、获奖率与备赛成本——塔尖有多窄、塔基有多宽，一看便知。</p>
+      <details class="tdetails"><summary>展开 / 收起数据依据表</summary>
+      <table class="ptable"><caption>分层数据依据：主要赛事的参赛规模、获奖率与备赛成本</caption>
+        <thead><tr><th scope="col" style="width:15%">赛事</th><th scope="col" style="width:27%">参赛规模</th><th scope="col" style="width:27%">获奖率 / 塔尖</th><th scope="col">备赛成本</th></tr></thead>
+        <tbody>
+          <tr><td data-label="赛事"><b>物理奥赛</b></td><td data-label="参赛规模">预赛全国 52 万（2014）→ 88 万（2018），为历史数据，仅作量级参考；近年官方总数未核实</td><td data-label="获奖率 / 塔尖">赛区一等奖全国定额 1200 名 / 年；上海 2026 年一等 79 名</td><td data-label="备赛成本">高一每天 1–2 小时、高二 3–4 小时，赛前停课集训 1–3 个月（机构估算）</td></tr>
+          <tr><td data-label="赛事"><b>数学奥赛</b></td><td data-label="参赛规模">省级数百至数千人</td><td data-label="获奖率 / 塔尖">上海省一约 91 人 / 年（2022 年数据，历史数据，仅作量级参考）</td><td data-label="备赛成本">同物理量级</td></tr>
+          <tr><td data-label="赛事"><b>CSP-J/S</b></td><td data-label="参赛规模">2025 全国"突破 32 万人次"（CCF 口径；另有 80 万一说，未核实）</td><td data-label="获奖率 / 塔尖">第一轮晋级率 26%–50%；一等率 5%–8%；上海 2025 线 J 64 / S 56.5</td><td data-label="备赛成本">培训年课 1 万–3 万元（样本）；J 组 1–2 年</td></tr>
+          <tr><td data-label="赛事"><b>青创赛</b></td><td data-label="参赛规模">第 38 届（2023）作品超 1.4 万件</td><td data-label="获奖率 / 塔尖">一等奖率约 4%；约 40% 申报者有奖（含优胜奖）</td><td data-label="备赛成本">课题 6–12 个月，依赖学校指导教师</td></tr>
+          <tr><td data-label="赛事"><b>雏鹰杯</b></td><td data-label="参赛规模">2024 年 500 余校、5000 余项目</td><td data-label="获奖率 / 塔尖">获奖率约 30%</td><td data-label="备赛成本">课题 3–6 个月</td></tr>
+          <tr><td data-label="赛事"><b>宋庆龄发明奖</b></td><td data-label="参赛规模">第 20 届 5.7 万余人参赛、4.6 万余件作品</td><td data-label="获奖率 / 塔尖">获奖率约 8.8%（按参评作品）；金奖率约 0.12%–0.8%（两种口径并存：按全部参赛作品计约 0.12%，按通过审核作品计约 0.8%）</td><td data-label="备赛成本">地方遴选 + 专家评审两关</td></tr>
+          <tr><td data-label="赛事"><b>外研社杯</b></td><td data-label="参赛规模">第 22 届 148 万名高中生</td><td data-label="获奖率 / 塔尖">全国特等奖 180 人——148 万人里只有 180 人（约 0.012%）</td><td data-label="备赛成本">初赛线上零门槛</td></tr>
+          <tr><td data-label="赛事"><b>NEPTS</b></td><td data-label="参赛规模">年均约 300 万量级</td><td data-label="获奖率 / 塔尖">总获奖率 40%（近年放宽后口径）</td><td data-label="备赛成本">无门槛</td></tr>
+          <tr><td data-label="赛事"><b>机器人</b></td><td data-label="参赛规模">2025 世界机器人大赛总决赛 2.5 万+ 选手</td><td data-label="获奖率 / 塔尖">无统一获奖率口径；世锦赛名额约 3%</td><td data-label="备赛成本">战队制，学期计；年费 1–2 万 + 器材（报道口径）</td></tr>
+        </tbody>
+      </table>
+      </details>
+      <button type="button" class="toggle-more" data-more aria-expanded="false">关于"代做"，评审怎么防 <span class="tm-chev">▾</span></button>
+      <div class="expandable"><p style="font-size:13.5px;color:var(--ink2);margin-top:10px"><b>关于代做（交叉验证确认）：</b>青创赛市一等奖里既有大学毕设级作品，也有配件几十元的生活型作品，电商存在"一条龙"代做。防线是查新 + 实验日志 + 现场问辩 + 第 41 届新增的动手实践考察；2020 年昆明小学生癌症基因项目撤奖后规则收紧，2024 年后一等奖率跌破 5%，评审转向"看人"。这也是普娃靠真实小课题拿塔基奖项反而稳妥的原因。</p></div>
+
+      <h3 class="subhead" id="joinlist">普娃可参与清单</h3>
+      <p class="subhead-note">白名单 47 项公益零收费；凡向家长收费的"白名单培训 / 保送国赛"都是违规信号。点开分组看每项的适合年级与实操信息（未载明的写"以当年章程为准"）。</p>
+      <div class="plist">
+        <div class="pgroup"><button type="button" class="pg-head" aria-expanded="false"><h3>线上答题类 · 合计投入不到 2 小时</h3><span class="pg-count">2 项</span><span class="pg-chev">▾</span></button><ul class="expandable">
+          <li><b>全国青少年禁毒知识竞赛</b>（白名单第 23 项）<span class="gtag later">适合：五年级起 · 低年级还不能报</span><span class="how">实操：线上答题约 3 分钟，经学校组织参加；具体时间以当年章程为准。</span></li>
+          <li><b>"美丽中国"全国版图知识竞赛</b>（第 28 项）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：可个人报名，电子证书，获奖面 ≤20%；投入以线上答题为主。</span></li>
+        </ul></div>
+        <div class="pgroup"><button type="button" class="pg-head" aria-expanded="false"><h3>作品征集类 · 会画画 / 写字 / 用 AI 工具即可</h3><span class="pg-count">5 项</span><span class="pg-chev">▾</span></button><ul class="expandable">
+          <li><b>全国中小学生绘画书法作品比赛</b>（第 35 项）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：提交一幅绘画或书法作品参赛；报名方式与时间以当年章程为准。</span></li>
+          <li><b>"希望颂"全国青少年书画艺术大展</b>（第 41 项）<span class="gtag">适合：小学 1–3 年级起</span><span class="how">实操：书画作品投稿；具体组别与时间以当年章程为准。</span></li>
+          <li><b>全国青少年 AI 辅助生成数字艺术创作者大赛</b>（第 45 项）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：用 AI 工具创作数字作品线上提交，<b>匿名评审，不拼学校名气</b>。</span></li>
+          <li><b>中华诗词美育大赛</b>（第 30 项）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：诗词类作品 / 展示参赛；报名方式以当年章程为准。</span></li>
+          <li><b>全国中小学生海洋文化创意设计大赛</b>（第 42 项）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：围绕海洋主题做创意设计作品提交；时间以当年章程为准。</span></li>
+        </ul></div>
+        <div class="pgroup"><button type="button" class="pg-head" aria-expanded="false"><h3>动手 / 发明类 · 有想法就能起步</h3><span class="pg-count">3 项</span><span class="pg-chev">▾</span></button><ul class="expandable">
+          <li><b>全球发明大会中国区 ICC</b>（第 17 项）<span class="gtag">适合：1–2 年级起（设低年级组）</span><span class="how">实操：1–2 年级组重"发现问题的过程"，获奖面宽（一等 ≤10% / 二等 ≤20% / 三等 ≤50%）；从一个生活问题起步即可。</span></li>
+          <li><b>宋庆龄发明奖创意奖</b><span class="gtag">适合：小学 3 年级起（次级口径）</span><span class="how">实操：只需文字说明 + 照片，不要求做实物；随发明奖地方遴选节奏申报，日期以当年通知为准。</span></li>
+          <li><b>全国青少年劳动技能与智能设计大赛</b>（第 29 项）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：初赛只需海报 + 线上问答，起步投入小。</span></li>
+        </ul></div>
+        <div class="pgroup"><button type="button" class="pg-head" aria-expanded="false"><h3>信息 / AI 入门类</h3><span class="pg-count">3 项</span><span class="pg-chev">▾</span></button><ul class="expandable">
+          <li><b>全国青少年信息素养大赛初赛</b>（白名单第 2 项内）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：线上答题，Scratch / Python 基础即可；随该赛事 1–4 月报名窗口参加。</span></li>
+          <li><b>全国青少年人工智能大赛赛道 1/2</b>（第 18 项）<span class="gtag">适合：以当年章程为准</span><span class="how">实操：考 AI 基础认知 + 工具应用；2026 年首届决赛在上海。</span></li>
+          <li><b>全国青少年人工智能创新挑战赛 · 生成式 AI 应用专项赛</b>（第 1 项）<span class="gtag">适合：小学低年级起</span><span class="how">实操：用生成式 AI 工具完成应用作品；具体赛程以当年章程为准。</span></li>
+        </ul></div>
+        <div class="pgroup"><button type="button" class="pg-head" aria-expanded="false"><h3>上海官方低门槛活动 · 通过学校参加</h3><span class="pg-count">7 项</span><span class="pg-chev">▾</span></button><ul class="expandable">
+          <li><b>上海市青少年科技节</b><span class="gtag">适合：各年级（学校组织）</span><span class="how">实操：全员活动，"人人都参与、校校有活动"，跟着学校安排走即可。</span></li>
+          <li><b>上海青创赛 · 科学幻想绘画</b><span class="gtag">适合：7–14 岁</span><span class="how">实操：认真画完一幅科幻画就有优胜奖；经学校 / 区级通道申报，时间以当年通知为准。</span></li>
+          <li><b>雏鹰杯专题项目</b><span class="gtag">适合：小学 2 年级至初中</span><span class="how">实操：个人可通过"萌动上海"公众号自主报名，无需区级选拔；课题周期 3–6 个月。</span></li>
+          <li><b>"科奇少年"专项活动</b>（上海科技馆）<span class="gtag">适合：以当年招募公告为准</span><span class="how">实操：科普讲解员招募，培训后发结业证书；关注上海科技馆招募公告。</span></li>
+          <li><b>上海市学生阳光体育大联赛</b><span class="gtag">适合：各年级（学校组织）</span><span class="how">实操：市级赛事 109 项，定位"人人上场"，经学校组队参加。</span></li>
+          <li><b>区级学生艺术节</b><span class="gtag">适合：各年级（学校组织）</span><span class="how">实操：校级作品评选、班级合唱无选拔门槛，跟着学校节奏参加。</span></li>
+          <li><b>上海市青少年科学研究院"小研究员"</b><span class="gtag">适合：以当年招募公告为准</span><span class="how">实操：每年招 3000 余名，有兴趣就能报；按市青少年科学研究院公告报名。</span></li>
+        </ul></div>
+      </div>
+
+      <h3 class="subhead">普娃升学真正起作用的（按重要性排序）</h3>
+      <p class="subhead-note">小学段看小升初规则，初中段看中考排序——上海中考本身就是"去证书化"的：名额分配纯分数录取，综评合格即满分，自招只收区级及以上荣誉称号。</p>
+      <div class="rankbox">
+        <p style="margin:0 0 4px"><b>小学段（小升初）：</b>民办报名超计划才摇号，<b>竞赛证书零作用</b>；唯一的例外是三公（三公＝上外附中、上实、浦外三所可自主选拔的公办学校）——证书在那里也只是<b>软参考</b>，简章明文看的是综合素质与荣誉称号。所以小学段真正起作用的是<b>校内表现、成长手册和校级及以上荣誉称号</b>，不是囤证书。</p>
+        <p style="margin:10px 0 0"><b>初中段（中考），按重要性排序：</b></p>
+        <ol>
+          <li><b>中考统考分数</b>——尤其语数外三科合计与数学（同分排序靠前项）</li>
+          <li><b>校内排名</b>——名额分配到校以初中校为单位投档，普通初中的靠前名次比头部民办的中游更有利</li>
+          <li><b>一模成绩</b>——只对自招有意义；不在区前列可放弃自招，主攻到区 / 到校</li>
+          <li><b>不丢分项约 170 分</b>——综评 50 分（填完整即可，2024 年起综评面试已取消）+ 日常考核 75 分 + 理化实验操作 15 分 + 体育 30 分，是普通孩子最容易稳拿的</li>
+          <li><b>区级及以上荣誉称号</b>（区三好、区优秀少先队员等）——自招材料唯一官方认可的"证书类"，靠校内表现可得</li>
+        </ol>
+        <button type="button" class="toggle-more" data-more aria-expanded="false">哪些对分数没用 · 哪些有条件成立 <span class="tm-chev">▾</span></button>
+        <div class="expandable">
+        <p><b>对升学分数没用（但对孩子本人可能有用）：</b>各类竞赛获奖证书（自招明文不要、民办小升初明文禁用、综评不区分、名额分配不看）；志愿服务时长、阅读量、社会实践"含金量"（官方只认课时达标：社会考察 136 + 公益劳动 80 + 职业体验 32 + 安全实训 24 课时，由学校集体组织）；校级奖项（仅三公网报和综评典型事例有记录位置）。</p>
+        <p><b>有条件成立的：</b>艺术 / 体育特长通道仅当孩子有真特长、已在梯队内才现实（艺术团龄 2 年硬线，初二前必须入团；市级艺术骨干文化课还要过自招线 +50~80 分），名额个位数，不适合"临时培养"；奥数训练只对"初中分层 + 四校自招"这一条窄路有直接价值（据家长侧信息，部分初中入学后有分层安排，未经学校官方确认）——<b>这句判断只适用于走名额分配 / 统招的普通学生</b>；对竞赛赛道的孩子，奥赛训练的直接价值是强基破格与国家集训队保送，那是另一条路。对名额分配 / 统招路线，课内数学深度 + 中考题型熟练度更重要。</p>
+        </div>
+      </div>
+
+      <h3 class="subhead">按赛事性质分四档</h3>
+      <p class="subhead-note">与上面的"三层"不同：四档按赛事的官方身份分类——从国家级学科奥赛到民间商业赛。</p>
+      <div class="tiers">
+          <div class="tierbox t1"><div class="t">第一档 · 国家级学科奥赛</div><p>五大学科奥林匹克（数 / 理 / 化 / 生 / 信息），面向高中，认可度最高，唯一制度化出口是强基破格。</p></div>
+          <div class="tierbox t2"><div class="t">第二档 · 教育部白名单</div><p>47 项全国性竞赛，官方"合规可放心参加"范围；结果不得作为招生依据和高考加分项目。</p></div>
+          <div class="tierbox t3"><div class="t">第三档 · 上海市级官方赛事</div><p>青创赛、明日科技之星、雏鹰杯、未来工程师等，市教委 / 市科协 / 团市委主办，本地认可度高。</p></div>
+          <div class="tierbox t4"><div class="t">第四档 · 民间商业赛</div><p>未列入白名单的全国性竞赛，教育部口径即属违规"黑竞赛"；收费高、兜售奖项是点名打击特征。</p></div>
+        </div>
+
+      <!-- ===== 结论复述（原开场结论框，移至第二幕前） ===== -->
+      <h3 class="subhead">结论复述 · 证书与升学的真实位置</h3>
+      <p class="subhead-note">开场结论的完整版：第二幕逐环节展开之前，先把政策口径一次说清。</p>
+<div class="verdict">
+          <h2>先说结论：证书在上海升学中的真实位置</h2>
+          <p>上海现行政策下，竞赛证书在<b>小升初和中考环节被明文"脱钩"</b>——不加分、不作招生依据。仍有制度性硬作用的只剩三条：<b>强基计划破格入围</b>（奥赛国赛银牌+）、<b>国家集训队保送清北</b>、<b>艺术骨干 / 优秀体育学生资格通道</b>（降分投档）。凡是宣传"拿奖保送 / 加分"的，按官方口径都是违规"黑竞赛"的特征。</p>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">展开完整结论与术语说明 <span class="tm-chev">▾</span></button>
+          <div class="expandable">
+            <p style="margin-top:10px">细则：民办摇号不看证书；中考自招（＝高中自主招生）简章明文"无需提供各类竞赛获奖证书"；中考综评（＝综合素质评价，记录学生在校表现的档案）合格即满分 50 分，科创成果只是记录材料。强基破格＝五大学科奥赛全国决赛银牌及以上的选手，可绕过强基计划入围分数线、直接进入高校校测的通道；2026 年起多校取消破格或改为单科破格，同济、西安交大等提至全国决赛一等奖。国家集训队保送＝国赛前列进集训队者直接保送清北。</p>
+            <p style="margin-top:8px">内容依据 2026 年 11 月 29 日的四路一手来源调研（教育部、上海市教委、赛事官网与学会通知），并经 2026 年 12 月 2 日两次扩围更新：新增按比赛分层的评估与六方视角对照，修正 8 处原结论。</p>
+          </div>
+        </div>
+      <div class="oneline"><span class="ol-t">一句话结论</span>给普通家庭：<b>证书不加分</b>；孩子感兴趣，就从低门槛项目里选 1–2 个认真参加；真正要保的是<b>校内成绩和区级荣誉称号</b>。</div>
+
+      <!-- ================= 第二幕 · 升学 ================= -->
+      <div class="sec-head" id="policy"><h2>第二幕 · 升学：证书能进哪个栏目</h2><span class="sub">证书到底进哪个栏目、起多大作用、依据是什么——这是整份调研的核心问题。沿着升学路径逐个环节点亮。</span></div>
+      <div class="sec-rule"></div>
+      <div class="scrolly" data-scrolly>
+        <div class="viz"><div class="viz-panel">
+          <div class="chain">
+            <div class="chain-node" data-viz="x1"><span class="cn-dot"></span><div><div class="cn-t">小升初 <span class="cn-status">零作用</span></div><p class="cn-d">民办摇号 · 三公例外约 900 人 / 年</p></div></div>
+            <div class="chain-node" data-viz="x2"><span class="cn-dot"></span><div><div class="cn-t">中考自招 <span class="cn-status">明文不用</span></div><p class="cn-d">只收区级及以上荣誉称号 · 艺体特长是例外通道</p></div></div>
+            <div class="chain-node" data-viz="x3"><span class="cn-dot"></span><div><div class="cn-t">中考综评 <span class="cn-status">只记录 · 不加分</span></div><p class="cn-d">合格即 50 分 · 科创成果只是记录材料</p></div></div>
+            <div class="chain-node" data-viz="x4"><span class="cn-dot"></span><div><div class="cn-t">高考强基 <span class="cn-status">唯一硬出口</span></div><p class="cn-d">国赛银牌+破格入围 · 集训队保送清北</p></div></div>
+          </div>
+        </div><p class="viz-cap">一条升学路径，四个环节：前三个环节证书都被政策挡在门外，只有最后一个环节留了一条窄门。</p></div>
+        <div class="steps">
+          <div class="step" data-set="x1"><div class="step-card">
+            <div class="step-k">环节 1 · 小升初</div>
+            <h3>小升初：零作用</h3>
+            <p>民办报名超计划才摇号；市教委文件明文<b>严禁以各类考试、竞赛、培训成绩或证书作为招生依据</b>。唯一的例外是三公自主选拔（合计约 <b>900 人 / 年</b>），简章看的也是综合素质与荣誉称号，不是竞赛证书。</p>
+          </div></div>
+          <div class="step" data-set="x2"><div class="step-card">
+            <div class="step-k">环节 2 · 中考自招</div>
+            <h3>中考自招：简章明文不用</h3>
+            <p>自招简章写明"<b>无需提供各类竞赛获奖证书</b>"，只收区级及以上荣誉称号；创新能力靠现场综合测试考。另有一条真实通道不在证书逻辑内：<b>艺体特长</b>——资格确认 + 专业测试 + 中考达线，降分投档。</p>
+          </div></div>
+          <div class="step" data-set="x3"><div class="step-card">
+            <div class="step-k">环节 3 · 中考综评</div>
+            <h3>中考综评：只记录、不加分</h3>
+            <p>综合素质评价<b>合格即满分 50 分</b>，填完整即可；科创成果只是纪实报告里的记录材料，<b>没有单独加分</b>，作用是"不缺项不被扣分"，区分度低。</p>
+          </div></div>
+          <div class="step" data-set="x4"><div class="step-card">
+            <div class="step-k">环节 4 · 高考强基</div>
+            <h3>唯一硬出口：强基破格</h3>
+            <p>五大学科奥赛<b>全国决赛银牌及以上</b>可破格入围强基校测——<b>省一 ≠ 破格</b>；国赛前列进国家集训队者保送清北。注意 <b>2026 年起多校取消或收窄破格</b>，报考前须按当年简章逐项复核。</p>
+          </div></div>
+        </div>
+      </div>
+      <h3 class="subhead">四环节速览与完整对照表</h3>
+      <p class="subhead-note">速览是四个环节的一句话版；完整表含 9 个环节的栏目、作用与依据性质，点开看。</p>
+      <div class="policy-peek">
+        <div class="pp"><div class="pp-t">小升初</div><p><b>零作用。</b>民办超计划才摇号，文件明文严禁以竞赛证书作为招生依据。</p></div>
+        <div class="pp"><div class="pp-t">中考自招</div><p><b>明文不用。</b>简章写明"无需提供各类竞赛获奖证书"，只收区级及以上荣誉称号。</p></div>
+        <div class="pp"><div class="pp-t">艺体特长</div><p><b>真实通道。</b>艺术骨干 / 优秀体育学生资格 + 专业测试 + 中考达线，降分投档。</p></div>
+        <div class="pp"><div class="pp-t">高考强基</div><p><b>最硬出口。</b>国赛银牌+破格入围；集训队保送清北。其余环节证书只记录、不加分。</p></div>
+      </div>
+      <button type="button" class="toggle-more" data-more aria-expanded="false">展开完整对照表（9 个环节 · 栏目 / 作用 / 依据） <span class="tm-chev">▾</span></button>
+      <div class="expandable">
+      <table class="ptable" style="margin-top:12px"><caption>证书在各升学环节的栏目对照：能进哪个栏目、实际作用与依据</caption>
+        <thead><tr><th scope="col" style="width:17%">升学环节</th><th scope="col" style="width:23%">证书能进入的栏目</th><th scope="col">实际作用</th><th scope="col" style="width:14%">依据性质</th></tr></thead>
+        <tbody>
+          <tr><td data-label="升学环节"><b>小升初民办录取</b></td><td data-label="证书能进入的栏目">无</td><td data-label="实际作用"><span class="tag-no">零作用。</span>报名人数超过招生计划才电脑随机录取，未超计划直接录取；市教委招生文件<span class="docno">（沪教委基〔2026〕9 号）</span>明文"严禁以各类考试、竞赛、培训成绩或证书等作为招生依据或参考"。</td><td data-label="依据性质">政策明文</td></tr>
+          <tr><td data-label="升学环节"><b>三公学校</b>（上实 / 浦外 / 上外附中）</td><td data-label="证书能进入的栏目">成长手册综合素质、荣誉称号</td><td data-label="实际作用"><span class="tag-mid">软参考。</span>三公不走摇号、自主选拔，合计约 900 人 / 年，是小升初的例外通道；2025 简章只写"综合素质优秀 + 荣誉称号"（浦外明文要求四或五年级校级及以上荣誉）；AMC8 / 小托福分数门槛是机构按录取者画像的推断，官方从未公布证书门槛。</td><td data-label="依据性质">明文 + 民间经验</td></tr>
+          <tr><td data-label="升学环节"><b>初中分班 / 理科班</b></td><td data-label="证书能进入的栏目">分班考成绩为主</td><td data-label="实际作用">决定校内分层。据家长侧信息，部分初中入学后有分层安排（未经学校官方确认）；无市级政策文件，属各校内部操作。</td><td data-label="依据性质">民间经验</td></tr>
+          <tr><td data-label="升学环节"><b>中考名额分配</b>（到区 / 到校）</td><td data-label="证书能进入的栏目">综评"创新精神与实践能力"板块 → 纪实报告</td><td data-label="实际作用"><span class="tag-mid">只记录、不加分。</span>综评合格赋 50 分、不合格扣分<span class="docno">（沪教委规〔2019〕3 号）</span>，且这 50 分仅用于名额分配批次；科创成果只是记录材料，没有单独加分，作用是"不缺项不被扣分"，区分度低。</td><td data-label="依据性质">政策明文</td></tr>
+          <tr><td data-label="升学环节"><b>高中自主招生</b></td><td data-label="证书能进入的栏目">无（明文排除）</td><td data-label="实际作用"><span class="tag-no">明文不用。</span>2026 年自招方案（进才、华二、大同、上中等）明文"无需提供各类竞赛获奖证书"，只收区级及以上荣誉称号证书；综合测试还会现场考创新能力。竞赛训练的价值是提升校测解题能力。</td><td data-label="依据性质">政策明文</td></tr>
+          <tr><td data-label="升学环节"><b>体育 / 艺术特长生</b></td><td data-label="证书能进入的栏目">市级资格确认门槛</td><td data-label="实际作用"><span class="tag-yes">真实通道。</span>艺术走艺术骨干资格、体育走优秀体育学生资格；过资格 + 专业测试 + 中考达线，属降分投档通道而非加分。</td><td data-label="依据性质">政策明文</td></tr>
+          <tr><td data-label="升学环节"><b>高考强基计划</b></td><td data-label="证书能进入的栏目">第二类考生破格入围校测资格；国家集训队保送</td><td data-label="实际作用"><span class="tag-yes">最硬的两条出口。</span>其一，<b>国家集训队保送</b>：国赛前列进国家集训队者直接保送清北、不经高考（量级：NOI 前 50、CMO 前 60、物理 / 化学 / 生物前 50）。其二，<b>强基破格入围</b>：五大学科任一奥赛全国决赛二等奖及以上（银牌+）可破格入围，限对应专业，高考仍须达特殊类型控制线。操作层注意：<b>破格入围 ≠ 录取</b>，仍须参加校测；强基<b>限报 1 所</b>，报名在<b>高考出分前</b>完成，录取后<b>不得转专业</b>。2026 年收窄：北师大、兰州大学取消破格（重大、大工、北航已于 2025 年取消）；但"取消"多被单科破格 / 加权替代（华南理工数学 ≥145 分、电子科大数学成绩 ×0.2 加权）；同济的"全国一等奖"与西安交大的"金牌"是同一标准（全国决赛一等奖），并非两档；人大只认数学、物理、信息三科；清华、浙大、南开、中国农大仍保留银牌及以上。</td><td data-label="依据性质">政策明文（各校简章）</td></tr>
+          <tr><td data-label="升学环节"><b>高考综合评价录取</b>（上海综评）</td><td data-label="证书能进入的栏目">高中综评纪实报告"创新精神与实践能力"板块</td><td data-label="实际作用">初审参考、面试重要参考（上海大学 2026 简章：综合总分 = 高考 85% + 校测 15%）；<b>无量化加分</b>。复旦 / 交大初审对科创奖项的倾斜未核实到简章明文。</td><td data-label="依据性质">政策明文</td></tr>
+          <tr><td data-label="升学环节"><b>高校专项计划</b></td><td data-label="证书能进入的栏目">无</td><td data-label="实际作用">户籍学籍硬条件（农村户籍 + 县高中 3 年学籍），上海城区学生基本不符合；复旦"腾飞计划"明文"论文和专利不得作为申请材料上传"。</td><td data-label="依据性质">政策明文</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:13.5px;color:var(--ink2);margin-top:14px"><b>政策红线原文</b>（教育部文件<span class="docno">教基厅函〔2020〕21 号</span>）："任何竞赛奖项均不作为基础教育阶段招生入学加分依据"；"严禁将各类竞赛获奖情况作为中考加分依据"。2022 年修订的管理办法第十九条：竞赛及结果不作为中小学招生入学依据，原则上不举办面向义务教育阶段的学科类竞赛。</p>
+      </div>
+
+      <!-- ===== 同学入口（原开场同学框，移至第三幕前） ===== -->
+      <div class="kidbox">
+          <span class="kt">同学看这里</span>
+          <p>一、比赛证书<b>不会给你的小升初和中考加一分</b>，这条是政策写死的。二、喜欢画画、编程、做手工，都能找到<b>认真参加就有收获</b>的比赛，不用先当"学霸"。三、判断要不要继续，只看一条：做完一道难题、完成一件作品，你是<b>兴奋</b>还是<b>长叹一口气</b>。</p>
+          <p><a href="#joinlist">我能参加什么 → 普娃可参与清单</a>　·　<a href="#timeline">我这个年级能干嘛 → 鱼骨时间线</a></p>
+        </div>
+
+      <!-- ================= 第三幕 · 时间轴 ================= -->
+      <div class="sec-head" id="timeline"><h2>第三幕 · 时间轴：从幼儿园到高三</h2><span class="sub">13 个年级节点钉在一条脊柱上，按学段推进：当前学段点亮，其余变淡。本幕后面附逐年级完整鱼骨图。</span></div>
+      <div class="sec-rule"></div>
+      <div class="scrolly" data-scrolly>
+        <div class="viz"><div class="viz-panel">
+          <div class="spineviz">
+            <div class="sv-row" data-viz="s0"><span class="sv-dot"></span><span class="sv-g">幼儿园</span><span class="sv-s">兴趣启蒙期</span></div>
+            <div class="sv-row" data-viz="s0"><span class="sv-dot"></span><span class="sv-g">一年级</span><span class="sv-s">兴趣启蒙期</span></div>
+            <div class="sv-row" data-viz="s0"><span class="sv-dot"></span><span class="sv-g">二年级</span><span class="sv-s">科创起步期</span></div>
+            <div class="sv-row" data-viz="s1"><span class="sv-dot"></span><span class="sv-g">三年级</span><span class="sv-s">科创积累期</span></div>
+            <div class="sv-row" data-viz="s1"><span class="sv-dot"></span><span class="sv-g">四年级</span><span class="sv-s">阶梯启动期</span></div>
+            <div class="sv-row" data-viz="s1"><span class="sv-dot"></span><span class="sv-g">五年级</span><span class="sv-s">衔接冲刺期</span></div>
+            <div class="sv-row" data-viz="s1"><span class="sv-dot"></span><span class="sv-g">六年级</span><span class="sv-s">初中衔接期</span></div>
+            <div class="sv-row" data-viz="s2"><span class="sv-dot"></span><span class="sv-g">初一</span><span class="sv-s">阶梯攀升期</span></div>
+            <div class="sv-row" data-viz="s2"><span class="sv-dot"></span><span class="sv-g">初二</span><span class="sv-s">关键卡位期</span></div>
+            <div class="sv-row" data-viz="s2"><span class="sv-dot"></span><span class="sv-g">初三</span><span class="sv-s">资格收获期</span></div>
+            <div class="sv-row" data-viz="s3"><span class="sv-dot"></span><span class="sv-g">高一</span><span class="sv-s">奥赛启动期</span></div>
+            <div class="sv-row" data-viz="s3"><span class="sv-dot"></span><span class="sv-g">高二</span><span class="sv-s">奥赛主力期</span></div>
+            <div class="sv-row" data-viz="s3"><span class="sv-dot"></span><span class="sv-g">高三</span><span class="sv-s">通道兑现期</span></div>
+          </div>
+        </div><p class="viz-cap">幼儿园到高三的 13 个节点：滚动到哪个学段，哪一段就亮起来。</p></div>
+        <div class="steps">
+          <div class="step" data-set="s0"><div class="step-card">
+            <div class="step-k">学段 1 · 启蒙期</div>
+            <h3>幼儿园–二年级：只种兴趣</h3>
+            <p>这个阶段<b>没有任何证书有升学用途</b>。能做的只有两件小事：袋鼠数学从一年级起步（趣味逻辑，6–8 周真题就能上场）；雏鹰杯从二年级起可以做第一个小课题，周期只要 3–6 个月。体艺专项拼的是十年积累，起步越早越从容。</p>
+          </div></div>
+          <div class="step" data-set="s1"><div class="step-card">
+            <div class="step-k">学段 2 · 小学段</div>
+            <h3>三–六年级：两道 12 周岁门槛</h3>
+            <p><b>CSP 认证与青创赛参赛都须满 12 周岁</b>——四五年级先学 C++，未满龄用 GESP 等级测评衔接。科创线在三年级成形（明日科技之星小学组、宋庆龄发明奖）；冲三公的家庭，四年级起认真维护<b>成长手册和校级荣誉</b>——那是简章明文条件。六年级满 12 岁，两道门同时打开。</p>
+          </div></div>
+          <div class="step" data-set="s2"><div class="step-card">
+            <div class="step-k">学段 3 · 初中段</div>
+            <h3>初一–初三：关键节点最密集</h3>
+            <p>CSP 第一轮 <b>9 月 20 日</b>（2025 届上海线：J 组 64 分 / S 组 56.5 分）→ 第二轮 <b>11 月 1 日</b>；雏鹰杯 9 月申报 → 次年 1 月终评；青创赛课题周期 6–12 个月、市赛终评 <b>3 月底</b>；明日科技之星 2 月通知 → 5 月终评。还有一个不可逆卡位：<b>艺术市级路线最晚初二入团</b>（团龄须满 2 年）。</p>
+          </div></div>
+          <div class="step" data-set="s3"><div class="step-card">
+            <div class="step-k">学段 4 · 高中段</div>
+            <h3>高一–高三：奥赛决战与兑现</h3>
+            <p>五大学科奥赛时间线：数学联赛 9 月中旬 → CMO 11 月底；物理 9/6 预赛 → 9/20 复赛 → 10 月底决赛；化学国初 9/7 → 国决 10 月底；生物联赛 5/11 → 国赛 8 月；信息学 NOIP 11/29 → 省选 4 月 → NOI 7 月。<b>全国决赛银牌以上触发强基破格</b>，集训队保送清北——兑现都在这一段。</p>
+          </div></div>
+        </div>
+      </div>
+      <h3 class="subhead">完整鱼骨时间线 · 逐年级展开</h3>
+      <p class="subhead-note">默认收起：先看每个年级的一句话概要，点年级标题展开该年级的事项、重点与时间 Gate；用下方筛只看某条线。日期以 2025 届为主（个别为 2026 届已公布安排），上海赛区口径优先；备赛周期为行业经验参考。</p>
+      <div class="filters" id="tlFilters"></div>
+      <div class="toolbar">
+        <button id="expandAll" type="button">全部展开</button>
+        <button id="collapseAll" type="button">全部收起</button>
+        <span style="font-size:12.8px;color:var(--ink3)">日期以 2025 届为主（个别为 2026 届已公布安排），上海赛区口径优先；备赛周期为行业经验参考。</span>
+      </div>
+      <div class="timeline" id="timelineEl"></div>
+
+      <!-- ================= 第四幕 · 证书库 ================= -->
+      <div class="sec-head" id="certs"><h2>第四幕 · 证书库：20 张证书卡</h2><span class="sub">每行一张证书：名称、一句话定位与难度星级；点开看主办、适合年级、备赛周期、五维雷达与逐轮时间线。难度星级与五维雷达为依据调研报告的综合评估，非官方数据。勾选"加入对比"（最多 3 个）可在上方叠加对比雷达。</span></div>
+      <div class="sec-rule"></div>
+      <div class="filters" id="certFilters"></div>
+      <div class="toolbar"><input type="search" id="certSearch" placeholder="按名称搜索证书 / 赛事…" aria-label="搜索证书" /></div>
+      <div class="compare-box" id="compareBox">
+        <h3>雷达对比</h3>
+        <p class="hint">五维口径：竞赛难度 / 备赛周期 / 竞争强度 / 政策认可 / 升学作用，均为 1–5 分。政策认可与升学作用依据报告中的政策原文与通道规则评估。</p>
+        <div class="compare-flex">
+          <div id="compareSvg"></div>
+          <div class="legend" id="compareLegend"></div>
+        </div>
+      </div>
+      <div class="certgrid" id="certGrid"></div>
+      <div class="showmore-wrap" id="certMoreWrap"><button type="button" id="certMoreBtn">显示全部证书卡片</button></div>
+
+      <!-- ================= 第五幕 · 六方视角 ================= -->
+<div class="sec-head" id="views"><h2>第五幕 · 六方视角：同一件事，六方怎么说</h2><span class="sub">【家长专区】政府、主办方、学校、培训班、家长、学生对同一批比赛的公开说法并排放在一起——五方基本同调，只有一方与官方口径不一致。依据 2026 年 12 月 2 日四路并行核查：政策原文、主办方章程与简章、学校招生文本、记者实测与机构官网、家长社区与学生自述。</span></div>
+<div class="sec-rule"></div>
+<div class="scrolly" data-scrolly>
+<div class="viz"><div class="viz-panel">
+<div class="partyviz">
+<div class="pv-row" data-viz="gov"><span class="pv-name">政府官方</span><span class="pv-tag">定规则的一方 · 与升学脱钩</span></div>
+<div class="pv-row" data-viz="org"><span class="pv-name">杯赛主办方</span><span class="pv-tag">办比赛的一方 · 宗旨不写升学</span></div>
+<div class="pv-row" data-viz="sch"><span class="pv-name">学校</span><span class="pv-tag">招生的一方 · 简章不收证书</span></div>
+<div class="pv-row" data-viz="train"><span class="pv-name">培训班</span><span class="pv-tag">卖课的一方 · 与官方口径不一致</span></div>
+<div class="pv-row" data-viz="par"><span class="pv-name">学生家长</span><span class="pv-tag">付账的一方 · 主流已接受没用</span></div>
+<div class="pv-row" data-viz="stu"><span class="pv-name">学生本人</span><span class="pv-tag">参赛的一方 · 全或无的赌局</span></div>
+</div>
+</div><p class="viz-cap">六方逐个点亮：五方基本同调，只有培训班一方与官方口径相反。</p></div>
+<div class="steps">
+<div class="step" data-set="gov"><div class="step-card">
+<div class="step-k">一方 · 政府官方</div>
+<h3>定规则：与升学制度性脱钩</h3>
+<p>竞赛 = 公益兴趣活动，与招生入学、高考加分<b>制度性脱钩</b>；"拿奖助力升学"被定性为谣言、违法违规、涉嫌诈骗。</p>
+</div></div>
+<div class="step" data-set="org"><div class="step-card">
+<div class="step-k">二方 · 杯赛主办方</div>
+<h3>办比赛：宗旨里没有升学价值</h3>
+<p>没有一家的宗旨写升学价值；近年改革方向高度一致——<b>防代做</b>：问辩 + 动手实践 + 技能测试，评审转向"看人"。</p>
+</div></div>
+<div class="step" data-set="sch"><div class="step-card">
+<div class="step-k">三方 · 学校</div>
+<h3>招生：不收证书，只看现场能力</h3>
+<p>招生文本不收竞赛证书，学校官网喜报却展示奥赛成绩——竞赛成绩是<b>学校办学成果的证明，不是学生的升学筹码</b>。</p>
+</div></div>
+<div class="step" data-set="train"><div class="step-card">
+<div class="step-k">四方 · 培训班</div>
+<h3>卖课：与官方口径正好相反</h3>
+<p>把竞赛结果做成<b>可收费、可退款的商品承诺</b>——"二等奖保障""简历必填"。价格带：信奥 C++ 体系班年约 <b>1 万–3.5 万元</b>，科创课题辅导卡数千元起，付费考级 300–580 元 / 人次。</p>
+</div></div>
+<div class="step" data-set="par"><div class="step-card">
+<div class="step-k">五方 · 学生家长</div>
+<h3>付账：主流已接受"没用"</h3>
+<p>主流已接受"<b>证书对升学分数没用</b>"；账本排序是孩子状态 &gt; 时间 &gt; 陪跑精力 &gt; 钱。残余的"万一有用"，是最顽固的缝隙。</p>
+</div></div>
+<div class="step" data-set="stu"><div class="step-card">
+<div class="step-k">六方 · 学生本人</div>
+<h3>参赛：全或无的赌局</h3>
+<p>竞赛对升学是"<b>全或无</b>"的赌局，对思维和抗压的塑造却是真实的——关键看有没有把文化课全押上。判断标准只有一条：解出难题后是兴奋，还是长叹一口气。</p>
+</div></div>
+</div>
+</div>
+<h3 class="subhead">六方依据全本 · 一致与冲突对照</h3>
+<p class="subhead-note">每张卡先给一句话立场，点开看依据、原话与出处；最后附六方对照表与收敛结论。</p>
+      <div class="view-intro">
+        <p>总览：<b>政府、主办方、学校、家长主流、学生五方基本同调</b>——证书不加分，竞赛价值在兴趣与能力。只有<b>培训班</b>一方与官方口径不一致，把奖项包装成"简历必填""综评加分"，甚至明码标价"二等奖保障"。下面每张卡先给一句话立场，点开看依据、原话与出处。</p>
+      </div>
+      <div class="viewgrid">
+        <div class="viewcard">
+          <div class="vhead"><h3>政府官方</h3><span class="vtag vtag-gov">定规则的一方</span></div>
+          <p class="vline">竞赛 = 公益兴趣活动，与招生入学、高考加分制度性脱钩；"拿奖助力升学"被定性为谣言、违法违规、涉嫌诈骗。</p>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">依据与原话 <span class="tm-chev">▾</span></button>
+          <div class="expandable">
+          <ul>
+            <li><b>制度框架：</b>白名单制度（2018 起）+《管理办法》<span class="docno">（教监管厅函〔2022〕4 号）</span>+ 2025—2028 新名单<span class="docno">（教监管厅函〔2025〕7 号，47 项）</span>：零收费、不得捆绑培训、结果不得作为招生依据和高考加分项目，证书须标注"不作为中小学招生入学依据"。</li>
+            <li><b>执法实例：</b>2024 年 1 月希望杯某场活动被京津冀多部门查处、试卷当场收缴；四部门提示（2024-01-11）点名"大师赛、希望杯、华杯赛"为黑竞赛。</li>
+            <li><b>上海口径：</b>《综评实施办法》<span class="docno">（沪教委规〔2019〕3 号）</span>中科创成果只是纪实记录材料，全文件无任何竞赛加分条款；雏鹰杯在市教委政协提案答复<span class="docno">（沪教委两会〔2025〕225 号）</span>中定位为小学 STEM 启蒙阶段活动。</li>
+          </ul>
+          <blockquote>"以立德树人为目的，旨在挖掘学生特长爱好、激发学生学习兴趣的<b>公益性教育活动，不应与招生入学存在任何关联</b>。"</blockquote>
+          <div class="vsrc">教育部监管司答记者问，2022-10-08；教育部《提醒》，2023-01-29</div>
+          </div>
+        </div>
+        <div class="viewcard">
+          <div class="vhead"><h3>杯赛主办方</h3><span class="vtag vtag-org">办比赛的一方</span></div>
+          <p class="vline">宗旨里没有一家写升学价值；近年改革方向高度一致——防代做：问辩 + 动手实践 + 技能测试。</p>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">依据与原话 <span class="tm-chev">▾</span></button>
+          <div class="expandable">
+          <ul>
+            <li><b>青创赛</b>（上海第 42 届实施方案，2026-11-16）：目的写"激发青少年好奇心、想象力、探求欲"；现场考察三环节——作品现场问辩、动手实践考察、创新素养和综合素质考察；获奖人数"不超过申报总人数的 40%"。全国赛章程评审标准"三自三性"，终评必须本人问辩 + 技能测试。</li>
+            <li><b>宋庆龄少年儿童发明奖章程</b>（2023 修订）：造假追回奖励；"任何地方组织机构不得强迫、诱导任何学校、学生或家长参加活动"。</li>
+            <li><b>雏鹰杯</b>（团市委、市教委、市少工委，2019）：定位"让更多少先队员能够在自己喜欢的领域探索和研究"——普及导向，非选拔。第 41 届上海青创赛评委韩鹏（媒体报道，2026-03）：AI 时代"过去以'工作量'为导向的评价标准正在弱化"。</li>
+          </ul>
+          <blockquote>CCF（CSP）公告（2019-08-23）："<b>不建议将 CSP 成绩作为职业晋升和升学的唯一依据，不建议以功利的心态参加 CSP 认证</b>"；问答补充："在校中小学生如不是学有余力，不建议过早参加"。NEPTS 简章（2025）明文："要<b>避免仅仅选拔'尖子生'</b>参加测评"，且"不提倡开设任何形式的培训学校和培训班"。</blockquote>
+          <div class="vsrc">青创赛第 42 届实施方案；全国青创赛章程；CCF 公告与问答（2019）；NEPTS 简章（2025）</div>
+          </div>
+        </div>
+        <div class="viewcard">
+          <div class="vhead"><h3>学校</h3><span class="vtag vtag-sch">招生的一方</span></div>
+          <p class="vline">招生文本不收竞赛证书，学校官网喜报则展示奥赛成绩——同一件事的两种呈现：竞赛成绩是学校办学成果的证明，不是学生的升学筹码。</p>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">依据与原话 <span class="tm-chev">▾</span></button>
+          <div class="expandable">
+          <ul>
+            <li><b>自招文本统一模板：</b>"（无需提供各类竞赛获奖证书）"——上海中学、同济一附中 2026 自招方案原文均有此句；材料只有两样：《报名信息确认表》+ 区级及以上荣誉称号证书。创新能力靠现场综合测试考。上中还明文："任何机构、公司和个人举办的各类自主招生考前培训班及相关的培训活动均与本校无关"。</li>
+            <li><b>三公同样不提竞赛：</b>上实只写"综合素质优秀 + 逻辑思维能力"，上外附中"综合素质优秀，具有较好外语素养"，浦外多一条"四或五年级获得校级及以上荣誉称号"。机构宣传的"AMC8 21 分 +""小托福 850 +"是按录取者画像的推断，学校从未公布。</li>
+            <li><b>分班安排的两种说法：</b>市教委文件<span class="docno">（沪教委基〔2026〕9 号）</span>要求均衡分班、严禁以任何形式选拔学生，学校对外只有"均衡分班""分层走班"等表述；据家长侧信息，部分初中入学后有分层安排（未经学校官方确认）。政策文本管招生环节，分班是校内教学安排，学校不对外发布细节。</li>
+            <li><b>综评只是程序性赋分：</b>官方定位"关注过程性和参与性，不强调发展水平的差异性"，合格即 50 分；初中学校只对纪实报告"完整 / 缺失"把关，不作区分。</li>
+          </ul>
+          <blockquote>校长论坛（复旦，2023-05）：南师附中校长徐飞提问"如何让学生保持对基础学科的学习动力，<b>而不是将竞赛作为一种手段</b>"；华二钱学森学院选拔看的是校内考试成绩，不是竞赛证书。</blockquote>
+          <div class="vsrc">上海中学 / 同济一附中 2026 自招方案（shmeea.edu.cn）；三公 2025 简章；市教委文件<span class="docno">沪教委基〔2026〕9 号</span></div>
+          </div>
+        </div>
+        <div class="viewcard">
+          <div class="vhead"><h3>培训班</h3><span class="vtag vtag-train">与官方口径不一致的一方</span></div>
+          <p class="vline">把竞赛结果做成可收费、可退款的商品承诺——与官方口径正好相反。</p>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">实测话术、价格与处罚 <span class="tm-chev">▾</span></button>
+          <div class="expandable">
+          <ul>
+            <li><b>记者实测话术</b>（新京报，2025-11-20）：某少儿编程机构称"学编程助力升学，三天（拿）国字号证书""可以降分保送"，主推付费考级为"孩子的第一张国字号证书"；另一家机构直播称"走点招需要给学校递交简历，其中需要填写获奖经历，需要这些证书。白名单比赛是有用的"；低龄焦虑话术——幼儿园大班学 Scratch，"如果说孩子听不懂的话，就说明他在同龄的孩子里面是属于思维能力比较差的，就更应该学了"。</li>
+            <li><b>明码标价的"保奖"：</b>某科创机构（机构官网，2026）A 类·速成提交写明"项目由我们提供并快速定制""学生参与度较低""1–2 周完成"；B 类含"二等奖保障政策"（三项参赛任一达二等奖即兑现，否则 50% 退款或次年免费重做、全额退款），并称"我们答辩入围率 100%"。上海某科创机构软文称科创经历"写在三公学校小升初的简历上……都是非常亮眼的存在"，宣称雏鹰杯"纳入初中综评体系"。</li>
+            <li><b>价格带</b>（均为机构口径）：信奥 C++ 体系班年约 2.5 万–3.5 万元（某少儿编程机构口径）；CSP 全年 1 万–2 万元起；科创课题辅导学期卡 2980 元 / 15 次、年卡 4980 元 / 30 次（机构官网明码）；付费考级报名费 300–580 元 / 人次（记者核实）。家长实测：9999 元"课程大礼包"、3.9 元体验课后被推销 3198 元课（新京报核实）。</li>
+            <li><b>五条销售链条：</b>①"简历"叙事——任何证书都是三公 / 点招简历"必填项"；②"综评"叙事——宣称某赛事"纳入综评体系"暗示加分；③"国字号 / 白名单"叙事——把付费考级（NCT、YCL 等非白名单）包装成"国字号证书"，用"3 个月付费考级、6 个月白名单赛事"的阶梯锁定长期付费（江苏家长实测：机构只组织收费的非白名单赛事，一直未组织白名单比赛）；④焦虑与分期——"学不会就是思维差"，一次性收超 5000 元大课包违反非学科培训收费红线；⑤"保奖"叙事——把竞赛结果做成可退款的商品。</li>
+            <li><b>被点名 / 处罚：</b>教育部 2022-11 通报 11 项违规竞赛，2023-02 通报仿冒"叶圣陶杯"系列，白名单内"致敬英雄"因违规被撤销举办资格；市场监管总局 2021-06 对 15 家机构虚构 / 夸大 / 诱导宣传罚款 3650 万元；黑猫平台截至 2025-11 少儿编程投诉 1623 条，主因退款难、虚假宣传、诱导消费（新京报核实）。从业者自述（澎湃新闻引带队指导老师）："专业人士把课题先设计好，交给学生去完成。学生只需要……完成规定动作即可。你可以在短时间内，获得这样一个（比赛甚至升学）的入场券"。</li>
+          </ul>
+          <blockquote>某少儿编程机构客服被问"编程能否助力升学"答："<b>编程能够直接保送清华北大。</b>"直播间同时打"简历加分""走点招"，宣称白名单名次可小升初"特招直招、提前预录、签约"。</blockquote>
+          <p class="debunk"><b>辟谣（请勿断章取义）：</b>上面这句是机构客服的销售话术，不是事实。不存在"学编程直接保送清北"——只有 NOI 前 50 名进国家集训队才有保送资格，NOI 银牌及以上才触发强基破格（见第一层分层与证书卡）。</p>
+          <div class="vsrc">新京报少儿编程调查，2025-11-20；某科创机构官网套餐页（2026）；教育部通报（2022-11、2023-02）；澎湃新闻（2020-07）</div>
+          </div>
+        </div>
+        <div class="viewcard">
+          <div class="vhead"><h3>学生家长</h3><span class="vtag vtag-par">付账的一方</span></div>
+          <p class="vline">主流已接受"证书对升学分数没用"；账本排序是孩子状态 &gt; 时间 &gt; 陪跑精力 &gt; 钱。</p>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">三类家长与原话 <span class="tm-chev">▾</span></button>
+          <div class="expandable">
+          <ul>
+            <li><b>焦虑跟风型（"先上车再说"）：</b>虎扑"儿子进丘班"帖（2026）家长自述奥数 + 信奥双线、白名单"一定参加"、机构考试"保证每次前三"，坦承"父母还要保持焦虑状态"；评论区共鸣在"钱还好，一年大几万，主要是精力""孩子一年 365 天每天 12 小时，家长也要陪着"。楼主最顾虑的是"孩子万一扛不住心态崩溃"，夫妻商量好"不快乐就算了"。</li>
+            <li><b>理性止损型（"试过、算过、退了"）：</b>水木社区（2024-01）家长陪课后觉得"题型设置是套路，讲课是套路"退掉某培训机构尖子班，又反思"只认识到了套路的一面"——退与悔交织。什么值得买汇总（2026 秋）：一位妈妈女儿奥数考 91 分反而停课，理由是"靠的是听话、认真、怕辜负我的期待，不是真的喜欢数学"；妈妈群共识：奥数真实价值就两样——思维训练和一次天赋筛查。信奥避坑指南的止损红线：学满一年看能否独立写出完整程序；解出难题后是兴奋还是长叹；"退出不是失败"。</li>
+            <li><b>兴趣导向型：</b>上海赫贤学校家长访谈（2026）：老大唯一坚持的课外班是奥数"因为他喜欢"，从不要求刷题、不为比赛加练；"没有给孩子任何的压力"所以兴趣保住了；但也坦承错过了阅读和英语培养期——佛系不是没账，只是账记在别处。</li>
+            <li><b>认知差距在两处：</b>一是机构话术与家长认知的时间差——家长想要的"白名单含金量"与机构实际交付的付费考级系统性错位；二是"锦上添花"的模糊地带——校长说科创奖项"只是锦上添花"，机构就用"简历亮眼""冲三公锦上添花"继续收费，家长很难证伪，这是官方"不加分"与家长"万一有用呢"之间最顽固的缝隙。</li>
+          </ul>
+          <blockquote>家长帮"岛叔"长文（2024-06）结论干脆："<b>2 个字——没用！</b>"（三公不看杯赛证书、地下杯赛是机构卖课工具）。家长账本共性：金钱约年 1–3 万 / 科，排在孩子状态、时间和陪跑精力之后。</blockquote>
+          <div class="vsrc">虎扑（2026）；水木社区（2024-01）；什么值得买妈妈群汇总（2026 秋）；家长帮（2024-06）；上海赫贤学校家长访谈（2026）</div>
+          </div>
+        </div>
+        <div class="viewcard">
+          <div class="vhead"><h3>学生本人</h3><span class="vtag vtag-stu">参赛的一方</span></div>
+          <p class="vline">竞赛对升学是"全或无"的赌局，对思维和抗压的塑造是真实的——关键看有没有把文化课全押上。</p>
+          <button type="button" class="toggle-more" data-more aria-expanded="false">学生自述与原话 <span class="tm-chev">▾</span></button>
+          <div class="expandable">
+          <ul>
+            <li><b>"退役"者的自述：</b>省队信奥选手（知乎 / 洛谷自述汇编）：高一停课两年，世界只有算法和模拟赛，英语 3500 词只背出"abandon"；NOI 银牌后意识到"没有保送，没有降分，甚至连一个像样的交代都没有"，颁奖那天"时不时地哭"。<b>但这不是故事的结尾：该选手十个月后高考 705 分、考进清华姚班。</b>同一批人并非全盘否定：吴佳翰两次 NOI 无缘集训队、高考数学 146 分，自述"多年竞赛经历磨炼了心理素质……高考的随机性要远远小于竞赛"。</li>
+            <li><b>对代做的看法：</b>曾获青创赛省一的学生汤云（化名，澎湃新闻 2020-07 访谈）指出审查"很难审核项目的原创性"，并列出质疑清单（代笔、复核程序、指导老师关联、利益关系）；她本人最难的是 SPSS 数据录入和论文写作——真做的学生卡在工具和写作上，这正是代做产业链的切入口。昆明小学生癌症课题事件中，学生本人的研究笔记写着"老师告诉我一个叫 C10orf67 的基因，我去查了'基因'的定义"——学生的记录恰好暴露了代做的深度。泉州晚报（2024-04）实测电商"一条龙"：机构称学生"基本不用参与实际过程，甚至不必知情……摆拍点视频照片，熟悉下作品重点，最后排练一下答辩"。</li>
+            <li><b>兴趣是促进还是扼杀，两极分化：</b>自驱型认为竞赛放大了兴趣；被推型（停课、爆零、习得性无助）描述为消耗。</li>
+          </ul>
+          <blockquote>家长圈广泛引用的判断标准：看孩子解出难题后是"<b>兴奋</b>"还是"<b>长叹一口气</b>"——前者继续，后者止损。</blockquote>
+          <div class="vsrc">hau.org.cn 信奥选手自述汇编；澎湃新闻学生汤云访谈（2020-07）；泉州晚报实测（2024-04）</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subhead">一致与冲突对照</h3>
+      <p class="subhead-note">同一议题，五方说法在哪里收敛、在哪里对撞——培训班在每个议题上都与官方口径不一致。</p>
+      <button type="button" class="toggle-more" data-more aria-expanded="false">展开对照表（4 个议题 × 6 方） <span class="tm-chev">▾</span></button>
+      <div class="expandable">
+      <table class="ptable" style="margin-top:12px"><caption>一致与冲突对照：六方对四个议题的说法</caption>
+        <thead><tr><th scope="col" style="width:13%">议题</th><th scope="col" style="width:22%">政府 / 主办方</th><th scope="col" style="width:15%">学校</th><th scope="col" style="width:18%">培训班</th><th scope="col" style="width:16%">家长</th><th scope="col">学生</th></tr></thead>
+        <tbody>
+          <tr><td data-label="议题"><b>证书对升学的作用</b></td><td data-label="政府 / 主办方">制度性脱钩，"助力升学"是谣言 / 诈骗</td><td data-label="学校">简章明文不要证书，只收荣誉称号</td><td data-label="培训班">"保送清北""简历必填""二等奖保障"</td><td data-label="家长">主流已接受"对升学分数没用"，残余"万一有用"</td><td data-label="学生">全或无的赌局（NOI 前 50 才保送）</td></tr>
+          <tr><td data-label="议题"><b>竞赛的意义</b></td><td data-label="政府 / 主办方">兴趣、普及、科学道德</td><td data-label="学校">招生看现场能力；竞赛是办学成果</td><td data-label="培训班">升学筹码、简历优化</td><td data-label="家长">思维训练 + 天赋筛查</td><td data-label="学生">思维与抗压塑造真实，但别全押</td></tr>
+          <tr><td data-label="议题"><b>代做</b></td><td data-label="政府 / 主办方">问辩 + 动手实践防代做，造假追回</td><td data-label="学校">（不公开表态）</td><td data-label="培训班">明码"速成提交""学生参与度较低"</td><td data-label="家长">知道普遍，态度分化</td><td data-label="学生">真做者卡在工具写作；代做被无奈接受</td></tr>
+          <tr><td data-label="议题"><b>普娃要不要参加</b></td><td data-label="政府 / 主办方">NEPTS / CCF 明文：面向大多数、学有余力才参加</td><td data-label="学校">综评不区分，学校不推证书</td><td data-label="培训班">"学不会就是思维差"，越早越好</td><td data-label="家长">可以试，但预设止损线</td><td data-label="学生">看解题后是兴奋还是长叹</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="view-concl">
+        <p><b>一句话收敛：</b>政府、主办方、学校、家长主流、学生五方的说法已基本一致——证书不加分、竞赛价值在能力与兴趣；与官方口径不一致的是培训班，靠"锦上添花"式模糊话术变现焦虑。</p>
+        <p>真正的分歧不在"要不要试"，而在<b>"试错成本谁来定、什么时候停"</b>。家长圈的行动句是：看孩子解题后是兴奋还是长叹。</p>
+        <p style="font-size:12.8px;color:var(--ink3)">未核实项："半代做 + 背稿可过关"的原出处未找到，等价表述见澎湃引述与某科创机构自述；上表机构价格多为机构口径转述，论坛观点为转述概括。</p>
+      </div>
+
+      <!-- ================= 收尾 ================= -->
+      <div class="browsebar"><span class="bb-t">读到这里想查细节：</span><button type="button" id="openAllDetails">一键展开全部详情</button><button type="button" id="closeAllDetails">全部收起</button></div>
+
+      <!-- ================= Pitfalls ================= -->
+      <div class="sec-head" id="pitfalls"><h2>避坑清单</h2><span class="sub">已停办、被取缔、被移出白名单的赛事，仍在以这些名义收费办赛的一律按黑竞赛对待。</span></div>
+      <div class="sec-rule"></div>
+      <div class="pitfalls">
+        <div class="pit"><h3>"拿奖助力升学 / 保送 / 加分"话术 = 黑竞赛特征</h3><p>教育部 2023 年提醒文件明文：通过公众号、微信群散布"考试获奖，助力升学"谣言、贩卖焦虑，属违法违规，涉嫌诈骗。</p></div>
+        <div class="pit"><h3>收费即违规</h3><p>白名单赛事零收费，不得与培训、游学、冬夏令营挂钩收费。凡是报名要交几百上千的"全国性竞赛"，先查白名单。</p></div>
+        <div class="pit"><h3>同名仿冒</h3><p>叶圣陶杯认准中国当代文学研究会主办的"全国中学生新作文大赛"（仿冒的"华人青少年作文大赛"系列已被通报违规）；希望之星认准央视，地方机构仿办的分赛区多。</p></div>
+        <div class="pit"><h3>已停办还在招生</h3><p>上海四大杯赛（中环杯、小机灵杯、亚太杯、走美杯，2017 年起停办）、华杯赛 / 华数之星、希望杯 / 希望数学、奥林匹克英语大赛、JEA China、五羊杯、美国大联盟、世奥赛等均已被叫停或点名违规。</p></div>
+        <div class="pit"><h3>初中物理 / 化学全国赛已停办</h3><p>两项赛事档案止于 2018 / 2019 年；2022 年修订的管理办法明确"原则上不举办面向义务教育阶段的学科类竞赛"。仍以此名义招生的，按黑竞赛对待。</p></div>
+        <div class="pit"><h3>蓝桥杯青少组已移出白名单</h3><p>蓝桥杯青少组在 2025—2028 新白名单中已被移除（2025 年举办依据为旧名单），不要再按"白名单赛事"宣传或付费参加。</p></div>
+        <div class="pit"><h3>"上海综评竞赛白名单"是商业说法</h3><p>官方依据本次未核实；市教委每年公布的"支持举办学科竞赛活动名单"<span class="docno">（沪教委高〔2025〕38 号）</span>是<b>大学生</b>的名单，不要混淆。另注意：21 世纪杯英语演讲现行组别只有青年组 / 大学组（18 岁以上），中小学生报不了。</p></div>
+      </div>
+
+      <!-- ================= Open questions ================= -->
+      <div class="sec-head" id="openq"><h2>未核实事项</h2><span class="sub">以下事项在调研中未能核实到一手原文，报名前须对官方文件复核，页面不替它们背书。</span></div>
+      <div class="sec-rule"></div>
+      <div class="openq">
+        <p class="peek">共 8 项未能核实到一手原文，报名前须对官方文件复核——<b>页面不替它们背书</b>。</p>
+        <button type="button" class="toggle-more" data-more aria-expanded="false">展开 8 项未核实事项 <span class="tm-chev">▾</span></button>
+        <div class="expandable">
+        <ul>
+          <li>2025—2028 白名单 47 项已逐项核对（2026-12-02）：<b>外研社杯在列</b>；叶圣陶杯及语文报杯、创新作文大赛等四项作文大赛已被移除，不在新名单内。本条已核实，列此备查。</li>
+          <li>上海市面向中小学生的市级竞赛白名单是否存在、"综评认可竞赛"名单的官方依据，均未核实。</li>
+          <li>上海市中学生作文竞赛未查到一手来源；上海本地纯学科竞赛 2025 年举办情况未核实。（初中物理、初中化学全国赛已确认停办，见避坑清单。）</li>
+          <li>各学科竞赛上海赛区的具体名额与分数线细节：数学上海省队名额、物理上海复赛分数线、化学上海省队选拔方式、生物上海省内选拔日期、NOIP 上海各类名额、NOI 2025 确切日期，均未逐项核实。</li>
+          <li>青创赛市赛网上申报确切窗口、未来工程师大赛校 / 区级月份与奖项等级、宋庆龄发明奖上海地区评选日期、希望之星各分会区逐轮月份、新概念作文第 29 届复赛确切日期，均以当年官方通知为准。</li>
+          <li>艺术骨干 / 优秀体育学生资格确认中各项目的具体门槛细目（体育认定目录本次仅核实到球类部分），以当年市级认定文件为准。</li>
+          <li>复旦、上海交大综评初审对科创奖项的倾斜，未核实到简章明文。</li>
+          <li>各赛事"典型备赛起点 / 周期"均为行业经验口径，非学会官方文件。</li>
+        </ul>
+        </div>
+      </div>
+
+      <footer>
+        <div class="sources"><b>主要来源：</b>教育部《关于公布 2025—2028 学年面向中小学生的全国性竞赛活动的通知》（教监管厅函〔2025〕7 号，<a href="https://www.moe.gov.cn/srcsite/A29/202510/t20251029_1418393.html" target="_blank" rel="noopener">moe.gov.cn</a>）· 教育部违规竞赛查处通报（2022-11-09）与抵制提醒（2023-01）· 沪教委基〔2026〕2 号、沪教委规〔2019〕3 号、沪教委体〔2025〕5 / 7 / 10 号（edu.sh.gov.cn）· 上海市教育考试院 2025 年自招方案（shmeea.edu.cn）· 各学科竞赛官网 / 学会（cpho.pku.edu.cn、chemsoc.org.cn、bxh.scbg.cas.cn、amcclub.org.cn、math-kangaroo.org.cn）· 高校强基简章（阳光高考平台 chsi.com.cn）。<br /><b>六方视角来源：</b>教育部监管司答记者问（2022-10-08）与四部门提示（2024-01-11）· 上海青创赛第 42 届实施方案（2026-11-16）、全国青创赛章程、宋庆龄发明奖章程（2023 修订）、CCF 公告与问答（2019）、NEPTS 简章（2025）· 上海中学 / 同济一附中 2026 自招方案、三公 2025 简章、复旦校长论坛报道（2023-05）、沪教委基〔2026〕9 号 · 新京报少儿编程调查（2025-11-20）、某科创机构官网套餐页（2026）、市场监管总局处罚（2021-06）、澎湃新闻（2020-07）、泉州晚报实测（2024-04）· 家长帮（2024-06）、水木社区（2024-01）、虎扑（2026）、什么值得买妈妈群汇总（2026 秋）、上海赫贤学校家长访谈（2026）· 信奥选手自述汇编（hau.org.cn）。</div>
+        <p>调研日期：2026 年 11 月 29 日；2026 年 12 月 2 日两次扩围更新（新增按比赛分层评估与六方视角对照，修正 FLL、叶圣陶杯、强基破格、小升初摇号口径等 8 处）。赛事日期以 2025 届为主、个别为 2026 届已公布安排，每年以当年官方通知为准；页面中的难度与雷达评级为依据调研报告的综合评估，不代表任何官方结论；六方视角中的机构价格多为机构口径转述、论坛观点为转述概括，引语均为短引。</p>
+        <p><b>署名与口径：</b>本页为个人整理，数据截至 2026 年 12 月 2 日；非官方发布，仅供参考，政策以当年教育部门文件为准。版本号 v2026.12，政策口径截至 2026 年 12 月。</p>
+      </footer>
+    </div>
+
+<script>
+/* ================= Data ================= */
+var CATS = [
+  {id:"all", name:"全部"},
+  {id:"math", name:"数学"},
+  {id:"phys", name:"理化生奥赛"},
+  {id:"info", name:"信息学"},
+  {id:"sci", name:"科创"},
+  {id:"robot", name:"机器人"},
+  {id:"lang", name:"语言文学"},
+  {id:"art", name:"艺术体育"},
+  {id:"policy", name:"政策节点"}
+];
+var CATNAME = {math:"数学", phys:"理化生奥赛", info:"信息学", sci:"科创", robot:"机器人", lang:"语言文学", art:"艺术体育", policy:"政策节点"};
+
+/* grades: g=年级, age=年龄, stage=阶段, side summary, items[] {c,t,ph,d,f,n,g,w} */
+var GRADES = [
+ {g:"幼儿园", age:"3–6 岁", stage:"兴趣启蒙期", side:"这个阶段没有任何证书有升学用途。唯一任务是把兴趣、基本功和长期训练的习惯种下去——体艺通道拼的是十年积累。",
+  items:[
+   {c:"art", t:"艺术 / 体育专项起步", ph:"阶段：兴趣启蒙", d:"从兴趣班开始接触一门艺术或体育专项。艺术骨干、优秀体育学生两条资格通道都要求多年连续积累，起步越早，初中拿名次、攒团龄越从容。", f:"兴趣、基本功、坚持的习惯", n:"此阶段报任何'竞赛班'都与升学无关，只看孩子是否喜欢。"},
+   {c:"robot", t:"机器人与编程体验", ph:"阶段：动手启蒙", d:"乐高搭建、图形化编程体验课，培养动手能力和逻辑兴趣，为小学阶段的机器人战队、编程学习打底。", f:"动手能力、空间感、专注力"},
+   {c:"lang", t:"希望之星幼儿组", ph:"阶段：口语启蒙", d:"希望之星英语风采大会设幼儿组，属展示型赛事，靠长期口语训练，不是考试型选拔。", n:"非白名单赛事；注意甄别地方机构仿办的分赛区。", w:1},
+   {c:"policy", t:"政策提醒", ph:"阶段：家长认知期", d:"教育部白名单里没有面向学龄前儿童的学科竞赛；义务教育阶段官方认可的赛事以科创、机器人、艺术体育为主。", n:"凡宣传'获奖助力幼升小'的，都是违规'黑竞赛'话术。", w:1}
+  ]},
+ {g:"一年级", age:"6–7 岁", stage:"兴趣启蒙期", side:"袋鼠数学和编程启蒙可以开始了。袋鼠是趣味逻辑赛，6–8 周真题就能上场，常作 AMC8 之前的启蒙衔接。",
+  items:[
+   {c:"math", t:"袋鼠数学 Level A 起步", ph:"阶段：数学启蒙 · 第 1 年", d:"Math Kangaroo 面向 1–12 年级分 6 级，一年级可报最低级别。以趣味逻辑题为主，真题训练 6–8 周即可参赛。", f:"趣味逻辑、读题与图形推理", g:"报名上年 9 月起；考试每年 3 月下旬（2025 届 3 月 29 日）"},
+   {c:"info", t:"编程启蒙（Scratch）", ph:"阶段：编程启蒙", d:"图形化编程培养逻辑与动手能力，是日后 C++ / CSP-J 阶梯的兴趣前奏，不急于考级。", f:"兴趣优先，建立'编程好玩'的正反馈"},
+   {c:"art", t:"体艺专项保持节奏", ph:"阶段：长期积累 · 持续", d:"保持每周固定训练。艺术单项比赛小学起可参加，体育专项的名次窗口在初中打开，但基本功都在小学打下。", f:"基本功与训练纪律"}
+  ]},
+ {g:"二年级", age:"7–8 岁", stage:"科创起步期", side:"雏鹰杯是上海科创赛事中起步最早的官方赛事之一：小学 2 年级就能做第一个小课题，周期只要 3–6 个月。",
+  items:[
+   {c:"sci", t:"雏鹰杯红领巾科创达人挑战赛", ph:"阶段：科创入门 · 第一个课题", d:"团市委、市教委、少先队市工委主办，小学 2 年级至初中可参加。做小发明 / 小课题，提交研究报告并完成查新查重，周期 3–6 个月。", f:"选题贴近生活、研究日志、查新报告", g:"9 月起经区科创大赛推选申报；专题项目个人网上报名 10 月 20 日截止；11 月下旬区级遴选；市级'小院士'决选约在次年 1 月（2025 届为 2026 年 1 月 11 日）"},
+   {c:"math", t:"袋鼠数学 Level B", ph:"阶段：数学启蒙 · 第 2 年", d:"继续以袋鼠保持数学兴趣与竞赛手感，不必提前刷奥数难题。", g:"考试每年 3 月下旬"},
+   {c:"art", t:"上海市学生艺术单项比赛", ph:"阶段：专项展示", d:"朗诵、故事、工艺等 11 个单项，分学段举行，学年内先区级选拔（5 月）再市级比赛。长期专项训练型赛事。", f:"选定一个单项持续练", n:"艺术单项获奖本身不能直接换市级艺术骨干资格（见初二、初三节点）。"}
+  ]},
+ {g:"三年级", age:"8–9 岁", stage:"科创积累期", side:"明日科技之星小学组开放（3 人同校团队），宋庆龄发明奖、FLL 机器人赛道也从三年级起步。科创线在这一年正式成形。",
+  items:[
+   {c:"sci", t:"明日科技之星（小学组）", ph:"阶段：科创积累 · 团队赛", d:"市教委、市科委、上海科普教育发展基金会主办；小学生组为 3 人同校团队。属综合素质测评型赛事：科创课题积累 + 答辩训练，区级推荐是门槛。", f:"课题积累 + 表达答辩", g:"市教委 2 月发通知（沪教委体〔2025〕5 号）；区级评审推荐后市级答辩（2025 届 5 月 10 日）"},
+   {c:"sci", t:"宋庆龄少年儿童发明奖", ph:"阶段：科创积累 · 发明类", d:"中国宋庆龄基金会、中国发明协会主办，白名单第 4 项。发明作品 + 说明，周期 3–6 个月；小学 3 年级起可着手（次级口径）。", f:"一件能演示的实物发明", g:"3 月省级报名 → 4 月省级评选 → 8 月全国决赛（2025 届 8 月 14–17 日）"},
+   {c:"robot", t:"FLL 机器人赛道（长三角）", ph:"阶段：机器人战队 · 起步", d:"FLL 在国内有全国统一体系（央馆—乐高教育科创活动，2025–2026、2026–2027 指南已发布），ACAMIS 只是国际学校的平行渠道。长三角青少年人工智能奥林匹克挑战赛'智能机器人'赛道含 FLL 项目，小学三年级以上可参加：乐高机器人任务 + 创新课题，战队制（竞赛队需 1–2 年系统训练）。", f:"搭建 + 编程 + 课题三线并行", g:"区级推荐 5 月 13 日前；市级比赛 5 月 30–31 日"}
+  ]},
+ {g:"四年级", age:"9–10 岁", stage:"阶梯启动期", side:"两个关键启动点：C++ 学习从四五年级起步（CSP-J 约需 1–2 年）；冲三公的家庭，四年级起要认真维护成长手册和校级荣誉——那是简章明文条件。",
+  items:[
+   {c:"info", t:"CSP-J 起步：开始学 C++", ph:"阶段：信息学阶梯 · 第 1–2 年", d:"入门级内容为基础语法、排序搜索、栈队列，系统学习约 1–2 年——这个周期对应每周 4–6 小时 + 300–500 道题的强度：二等约 1–2 年可达，一等约需 2 年。四年级先学起来，认证要等满 12 周岁（约六年级 / 初一）。", f:"语法扎实 + 基础算法", n:"2025 年起 CSP 认证当年 9 月 1 日前须满 12 周岁，未满龄只能学不能考，可用 GESP 等级测评衔接。", w:1, g:"CSP 报名 6 月底开放、9 月 6 日截止；第一轮 9 月、第二轮约 11 月（2025 届）"},
+   {c:"policy", t:"三公目标：成长手册与荣誉积累", ph:"阶段：政策节点 · 简章明文条件", d:"上实、浦外、上外附中 2025 简章的明文条件是四至五年级'综合素质优秀'＋校级及以上荣誉称号（浦外明文要求四或五年级荣誉）。从四年级起维护成长手册、争取校级荣誉。", f:"成长手册质量 + 校级及以上荣誉称号", n:"AMC8 20+ / 小托福 850+ 只是机构按录取者画像推断的民间门槛，学校从未公布。", w:1},
+   {c:"math", t:"袋鼠 → AMC8 衔接准备", ph:"阶段：数学启蒙 · 衔接期", d:"袋鼠高阶级别打底，逐步过渡到 AMC8 的代数 / 几何 / 数论 / 组合题型，为五六年级正式备考 AMC8 做准备。", f:"从趣味逻辑过渡到系统题型"}
+  ]},
+ {g:"五年级", age:"10–11 岁", stage:"衔接冲刺期", side:"AMC8 正式备考窗口（3–6 个月）；科创完成一个完整课题周期；C++ 完成 CSP-J 知识体系。三条线都在为初中衔接蓄力。",
+  items:[
+   {c:"math", t:"AMC8 备考与参赛", ph:"阶段：国际数学 · 首次正式参赛", d:"AMC8 面向 8 年级及以下。备考约 3–6 个月（真题 + 专题），内容为代数、几何、数论、组合。可获 Honor Roll、Distinction（前 1%）等证书。", f:"真题节奏 + 四大专题补齐", n:"国际赛事，不在白名单内；证书不能与国内升学政策挂钩，三公仅有民间画像参考。", g:"考试每年 1 月（2026 届 1 月 22 日）"},
+   {c:"sci", t:"科创课题完整周期", ph:"阶段：科创积累 · 深化", d:"在雏鹰杯 / 明日科技之星里完成一个完整的 3–6 个月课题（选题→实验→报告→答辩），为初中青创赛的 6–12 个月长课题衔接。", f:"研究日志与查新报告的规范性"},
+   {c:"info", t:"C++ 完成 CSP-J 体系", ph:"阶段：信息学阶梯 · 体系完成", d:"学完入门级全部内容后以模拟题保持手感，等满 12 周岁参加认证；学有余力可预习提高级的动态规划与图论。", f:"模拟上机节奏"}
+  ]},
+ {g:"六年级", age:"11–12 岁", stage:"初中衔接期", side:"满 12 岁后两道门同时打开：青创赛可以参赛了，CSP 也可以认证了。而小升初本身——证书零作用，不必为它囤任何证书。",
+  items:[
+   {c:"sci", t:"青创赛可参赛（满 12 岁）", ph:"阶段：科创主线 · 低年龄组 12–14 岁", d:"上海市青少年科技创新大赛由市科协、市教委等 15 家单位主办。课题周期 6–12 个月：立项→查新→实验 / 制作→研究报告→答辩，作品须申报日前两年内完成。六年级下 / 初一立项最合适。", f:"一个能持续一年的真问题", g:"秋冬区赛 → 市赛初评（约 4500 件选 400 件）→ 次年 3 月现场终评（2026 届 3 月 27–29 日）"},
+   {c:"info", t:"CSP-J 首次认证", ph:"阶段：信息学阶梯 · 首张认证证书", d:"满 12 周岁即可参加 CSP-J：第一轮笔试过线后参加第二轮上机，获入门级一 / 二 / 三等奖认证证书。", f:"上机实战与时间分配", g:"第一轮 2025 年 9 月 20 日（上海分数线 J 组 64 分）；第二轮 2025 年 11 月 1 日"},
+   {c:"policy", t:"小升初政策节点", ph:"阶段：政策节点 · 证书脱钩", d:"民办报名人数超过招生计划才电脑随机录取，未超计划直接录取；三公（上实 / 浦外 / 上外附中）不走摇号、自主选拔。市教委明文：严禁以各类考试、竞赛、培训成绩或证书作为招生依据或参考。", n:"为'小升初加分'囤的证书在这个环节一张都用不上。", w:1}
+  ]},
+ {g:"初一", age:"12–13 岁", stage:"阶梯攀升期", side:"信息学从 J 组向 S 组过渡；NEPTS、新概念作文开放报名；体育的'近三年成绩窗口'从这一年开始计时——初三认定时正好回溯到七年级。",
+  items:[
+   {c:"info", t:"CSP-J → CSP-S 过渡", ph:"阶段：信息学阶梯 · 提高级第 1 年", d:"提高级内容升级为动态规划、图论、复杂数据结构，再需 1–2 年。S 组第二轮成绩日后是 NOIP 报名资格的核心凭证。", f:"DP 与图论两大块", g:"第一轮 9 月（2025 届 S 组上海分数线 56.5 分）；第二轮约 11 月"},
+   {c:"lang", t:"NEPTS 全国中学生英语能力测评", ph:"阶段：英语 · 校内选拔型", d:"初一起可报，学校统一报名。初评笔试 + 听力，终评笔试（或笔试 + 口试）。全国奖总获奖比例为初评人数的 40%（一等奖 4%、二等奖 16%、三等奖 20%）。", f:"随课准备即可", n:"简章明文'不提倡开设任何形式的培训学校和培训班'。", g:"报名 9 月 1 日–10 月 11 日 → 初评 11 月 9 日 → 终评 12 月 7 日（2025 年第 33 届）"},
+   {c:"lang", t:"新概念作文大赛 A 组", ph:"阶段：语文 · 写作积累", d:"中福会主办、《萌芽》承办，A 组为中学生（初中至高中）。不命题、不限体裁、5000 字内，纸质投稿；复赛赴沪限时写作。", f:"长期写作积累，暑期完成初稿打磨", n:"第 29 届新增严禁 AI 代写 / 辅助创作硬条款；凡收'报名费 / 评审费'的均为假冒。", g:"5 月 1 日启动 → 11 月 10 日截稿 → 复赛次年 1–2 月"},
+   {c:"art", t:"体育名次积累窗口开启", ph:"阶段：艺术体育 · 成绩窗口第 1 年", d:"优秀体育学生资格看'近三年'认定目录赛事成绩（2025 年自 2022 年 9 月 1 日起算）。从七年级起参加目录内市级 / 区级赛事：目标市级个人前 5 名或区级第 1 名。", f:"选定目录内项目，连续参赛拿名次", g:"资格确认在初三 4 月，成绩窗口回溯三年"}
+  ]},
+ {g:"初二", age:"13–14 岁", stage:"关键卡位期", side:"这一年有两个不可逆的卡位：艺术市级路线最晚初二入团（团龄须满 2 年）；青创赛低年龄组进入主力年，但要知道它已经没有全国赛对应组别了。",
+  items:[
+   {c:"info", t:"CSP-S 冲刺", ph:"阶段：信息学阶梯 · 提高级第 2 年", d:"以 CSP-S 第二轮成绩为核心目标：它既是提高级认证，也是 NOIP 名额分配和省选门槛的前置凭证。", f:"整卷模拟与难题攻坚", g:"第一轮 9 月、第二轮约 11 月；NOIP 在 11 月下旬"},
+   {c:"sci", t:"青创赛低年龄组主力年", ph:"阶段：科创主线 · 市赛冲刺", d:"12–14 岁组完成 6–12 个月课题，冲市级一 / 二 / 三等奖、市科协主席奖。市级奖项可进入中考综评'创新精神与实践能力'板块记录。", f:"问辩表达 + 动手实践考察 + 创新素养测评", n:"2025 年起全国青创赛改为 15–24 岁，12–14 岁低年龄组不再有全国赛对应组别——市赛就是终点。", w:1, g:"市赛初评 3 月前（4500 余件选 400 件）→ 现场终评 3 月下旬"},
+   {c:"art", t:"艺术骨干关键 Gate：最晚初二入团", ph:"阶段：艺术体育 · 不可逆卡位", d:"市级艺术骨干路线要求市级学生艺术团优秀团员且连续团龄 2 年以上——最晚初二入团才来得及。区级路线可用八、九年级区级及以上个人比赛三等奖及以上（或区级艺术团优秀团员、团龄 2 年）报名。", f:"入团决定必须在初二做完", n:"艺术单项获奖不能直接换市级资格，市级只走艺术团路线。", w:1, g:"资格确认在初三：市级现场评价 4 月中下旬、区级 5 月中旬"}
+  ]},
+ {g:"初三", age:"14–15 岁", stage:"资格收获期", side:"艺体两条资格通道在这一年兑现：3–5 月资格确认，学业考试后填志愿，达线录取。中考综评里科创成果只记录不加分；自招明文不收竞赛证书。",
+  items:[
+   {c:"art", t:"艺术骨干学生资格确认", ph:"阶段：艺术体育 · 通道兑现", d:"市级路线：艺术团优秀团员（团龄 2 年+）→ 现场评价 → 公示 → 学业考试后填不超过 2 个艺术类自招志愿 → 达学校自设最低投档线录取。区级路线在名额分配批次后、统一批次前投档，须达公办普高最低投档线。", f:"现场评价表现 + 中考达线", g:"方案报备 3 月底前 → 市级评价 4 月中下旬 / 区级 5 月中旬 → 学业考试后填志愿录取"},
+   {c:"art", t:"优秀体育学生资格确认", ph:"阶段：艺术体育 · 通道兑现", d:"凭近三年认定目录成绩报名（市级个人前 5 / 集体前 6 主力，或区级第 1 名主力），4 月中下旬现场评价（专项素质 / 运动技能 / 参赛表现，全程录像，按招生规模 2 倍择优），公示后填志愿。", f:"专业测试 + 中考达线（市级须达规定分数线，区级须达普通高中最低投档线）", g:"方案报备 3 月 14 日前 → 现场评价 4 月中下旬 → 学业考试后填不超过 2 个艺体自招志愿"},
+   {c:"policy", t:"中考政策节点：综评与自招", ph:"阶段：政策节点 · 记录不加分", d:"中考综评'创新精神与实践能力'板块以客观数据导入区级及以上科技活动记录，毕业前遴选一项代表性探究报告 / 创新作品——只是记录材料，合格即 50 分。高中自招简章明文'无需提供各类竞赛获奖证书'，只收荣誉称号证书。", n:"竞赛训练在中考环节的真实价值，是提升自招校测（难度高于中考）的解题能力，不是证书本身。", w:1}
+  ]},
+ {g:"高一", age:"15–16 岁", stage:"奥赛启动期", side:"五大学科奥赛的主战场在这一年同时开闸：高一启动系统训练（1–2 年周期）。生物最特殊——高一高二才能参加，每人最多 2 次联赛。",
+  items:[
+   {c:"math", t:"数学奥赛启动系统训练", ph:"阶段：学科奥赛 · 第 1 年", d:"一试不超高中课标，二试接轨 IMO（几何 / 代数 / 数论 / 组合）。系统训练 1–2 年；冲省队者通常初中已学完高中数学。", f:"二试四大模块", g:"各省预赛 5–7 月 → 联赛 9 月中旬周日（2025 届 9 月 14 日）"},
+   {c:"phys", t:"物理 / 化学 / 生物启动", ph:"阶段：学科奥赛 · 第 1 年", d:"物理：学完高中物理后进入竞赛专题（向大学普通物理延伸，复赛含实验）。化学：学完高中化学后进入专题（严禁初中报名）。生物：高一系统学完普通生物学，当年即可首战联赛。", f:"先学完高中课程，再进竞赛专题", g:"物理预赛 9 月初；化学国初 9 月；生物联赛 5 月"},
+   {c:"info", t:"CSP-S → NOIP 衔接", ph:"阶段：信息学阶梯 · 联赛年", d:"NOIP 不接受个人报名，由学校按 CSP-S 成绩分配名额（A 基本 / B 激励 / C 推荐 / D 女生专项），仅高中生可正式参赛。省一是省选门槛。", f:"CSP-S 成绩决定 NOIP 入场券", g:"CSP 第二轮约 11 月 1 日 → NOIP 11 月下旬（2025 届 11 月 29 日）"},
+   {c:"lang", t:"外研社杯 / 叶圣陶杯（高中）", ph:"阶段：语言文学 · 白名单赛事", d:"外研社杯（北外主办，白名单第 25 项）高一可报：初赛线上笔试，复赛起演讲专项训练。叶圣陶杯新作文大赛设高一高二组（已移出 2025—2028 白名单）：写作积累 + 限时写作训练。", f:"外研社杯全程零收费；叶圣陶杯认准中国当代文学研究会主办", g:"外研社杯初赛 11 月–12 月；叶圣陶杯省级赛投稿约 11 月–次年 2 月"}
+  ]},
+ {g:"高二", age:"16–17 岁", stage:"奥赛主力期", side:"收获窗口集中打开：生物国赛在 8 月，数学 CMO 在 11 月，NOI 在 7 月——三个强基破格触发点都落在这一年前后。",
+  items:[
+   {c:"phys", t:"生物联赛主力年 → 国赛", ph:"阶段：学科奥赛 · 收获年", d:"联赛省级一等奖基础名额上限 60 人 / 省；国赛每省队 14 个基础名额 + 奖励名额，理论 + 实验各 50%。金牌约前 150 名、银牌 151–410 名，金银牌触发强基破格。", f:"普通生物学深度显著超高中课本", n:"每人最多参加 2 次联赛，高三严禁参加——高二是最后机会。", w:1, g:"报名 3 月 31 日前 → 联赛 5 月第二周周日（2025 届 5 月 11 日）→ 国赛 8 月"},
+   {c:"math", t:"数学联赛主力年 → CMO", ph:"阶段：学科奥赛 · 收获年", d:"联赛获省级一 / 二 / 三等奖；省一前列进省队（全国约 550 人）参加 CMO 冬令营，获金 / 银 / 铜牌，金银牌触发强基破格；前约 60 名进国家集训队。", f:"二试稳定性", g:"联赛 9 月中旬 → CMO 2025 年 11 月 24–30 日"},
+   {c:"phys", t:"物理决赛 / 化学国初", ph:"阶段：学科奥赛 · 收获年", d:"物理：复赛理论 + 实验笔试，省队 10–30 人进决赛（理论 320 + 实验 80），一等奖占 1/6、二等奖占 1/3，金银牌触发强基破格。化学：国初省级一等奖比率 ≤1%，省队选拔后进国决。", g:"物理预赛 9 月 6 日 → 复赛 9 月 20 日 → 决赛 10 月 25–29 日；化学国初 9 月 7 日"},
+   {c:"info", t:"省选 → NOI", ph:"阶段：信息学阶梯 · 塔尖", d:"省选两天上机，每省 5 人进省队；NOI 两天满分 700 分、全国约 300 人：前 50 名金牌进国家集训队并保送清北，51–200 名银牌，金银牌触发强基破格。", f:"省选决定一切", g:"省选 4 月上旬 → NOI 7 月下旬"}
+  ]},
+ {g:"高三", age:"17–18 岁", stage:"通道兑现期", side:"化学的主力参赛年就是高三（国初 9 月、国决 10 月）。这一年的关键词是兑现：强基破格入围、综评记录，都要在报考前按当年简章逐项复核。",
+  items:[
+   {c:"phys", t:"化学奥赛主力参赛年", ph:"阶段：学科奥赛 · 高三主力", d:"国初全国统一笔试 3 小时，省级一等奖比率 ≤1%；国决理论 4 小时 + 实验 4–5 小时（7:3），一、二等奖触发强基破格，高三选手进国家集训队。", f:"以高三为主力年倒排两年训练", n:"2026 年第 40 届化学决赛在上海举办（中国化学会已宣布，日期未公布）。", g:"国初 9 月 7 日 → 国决 2025 届 10 月 24–29 日（提前至 10 月，非惯例 11 月末）"},
+   {c:"policy", t:"强基计划破格入围", ph:"阶段：政策节点 · 硬出口（破格 / 保送）", d:"两条硬出口：国赛前列进国家集训队者直接保送清北、不经高考；五大学科任一奥赛全国决赛二等奖及以上（银牌+）可破格入围校测，限报考获奖学科对应专业，高考仍须达特殊类型控制线。省级奖项、联赛一等奖、CSP / NOIP 奖项不触发破格。破格入围 ≠ 录取，仍须参加校测；强基限报 1 所，报名在高考出分前，录取后不得转专业。", n:"2026 年起北师大、兰州大学等取消破格（重大、大工、北航 2025 年已取消），多校改为单科破格 / 加权（华南理工数学 ≥145 分、电子科大数学 ×0.2）；同济'全国一等奖'与西交'金牌'是同一标准；人大只认数学、物理、信息三科；清华、浙大、南开、中国农大仍保留银牌及以上。报考前以当年简章为准。", w:1, g:"触发轮次：NOI 7 月 → 生物国赛 8 月 → 物理 / 化学国决 10 月 → CMO 11 月"},
+   {c:"policy", t:"高考综评（上海）记录兑现", ph:"阶段：政策节点 · 参考不加分", d:"高中综评纪实报告'创新精神与实践能力'板块记录科创与竞赛成果，作综评初审参考与面试重要参考，无量化加分（上海大学 2026 简章：高考 85% + 校测 15%）。", n:"高校专项计划是户籍学籍硬条件，上海城区学生基本不符合，与竞赛无关。", w:1}
+  ]}
+];
+
+/* certs: radar dims order = [难度, 备赛周期, 竞争强度, 政策认可, 升学作用] */
+var CERTS = [
+ {id:"cmo", name:"全国中学生数学奥林匹克（联赛 + CMO）", cat:"math", tier:"第一档 · 国家级学科奥赛", wl:"yes", wlText:"白名单 · 数学类仅此一项",
+  org:"中国数学会", grades:"高中（高二、高三主力）", cycle:"系统训练 1–2 年，通常高一开始专项",
+  diff:5, radar:[5,4,5,5,4],
+  use:"全国决赛金 / 银牌触发<b>强基破格入围</b>（限对应专业）；集训队获保送资格。省级奖项不触发破格。",
+  rounds:[
+   {n:"第一轮 · 各省预赛", t:"5–7 月，各省自定", d:"部分省无预赛、名额到校。收获：<b>联赛入场券</b>（无奖项）。"},
+   {n:"第二轮 · 全国联赛", t:"9 月中旬周日（2025 届 9 月 14 日）", d:"一试 8:00–9:20（120 分，不超课标）+ 二试 9:40–12:30（180 分，接轨 IMO）。收获：<b>省级一 / 二 / 三等奖</b>；省一前列进省队（全国约 550 人）。"},
+   {n:"第三轮 · CMO 冬令营（决赛）", t:"2025 年 11 月 24–30 日（第 41 届，山西）", d:"收获：<b>金 / 银 / 铜牌</b>；金银牌触发强基破格；前约 60 名进国家集训队。"},
+   {n:"终点 · 国家集训队", t:"次年 3 月两阶段 60→15→6", d:"收获：<b>保送资格</b>（免高考）；6 人组国家队参加 IMO（次年 7 月）。"}
+  ],
+  note:"上海赛区 2025 届确切日期与省队名额数未逐项核实，以当年上海赛区通知为准。"},
+ {id:"cpho", name:"全国中学生物理竞赛（CPhO）", cat:"phys", tier:"第一档 · 国家级学科奥赛", wl:"yes", wlText:"白名单内",
+  org:"中国物理学会", grades:"高中", cycle:"1–2 年；初三 / 高一学完高中物理后进入专题",
+  diff:5, radar:[5,4,5,5,4],
+  use:"全国决赛金 / 银牌触发<b>强基破格入围</b>；前 50 名进国家集训队获保送资格。",
+  rounds:[
+   {n:"第一轮 · 预赛", t:"2025 年 9 月 6 日 9:00–12:00", d:"理论 400 分，全国统一命题。收获：<b>复赛资格</b>。"},
+   {n:"第二轮 · 复赛", t:"2025 年 9 月 20 日", d:"理论 320 分 + 实验笔试 80 分（2025 年起实验全国统一命题、与理论同日）。收获：<b>省级一 / 二 / 三等奖</b>；各省 10–30 人进省队。"},
+   {n:"第三轮 · 决赛", t:"2025 年 10 月 25–29 日（福州）", d:"理论 320 + 实验 80。收获：<b>全国一 / 二 / 三等奖</b>（一等奖占 1/6、二等奖占 1/3）；金银牌触发强基破格；前 50 名进集训队。"},
+   {n:"终点 · 国家集训队", t:"次年 3 月 1 日–4 月底二次选拔", d:"收获：<b>保送资格</b>；IPhO 5 人 + APhO 8 人。"}
+  ],
+  note:"上海赛区报名截止与复赛分数线未逐项核实。"},
+ {id:"ccho", name:"中国化学奥林匹克（CChO）", cat:"phys", tier:"第一档 · 国家级学科奥赛", wl:"yes", wlText:"白名单内",
+  org:"中国化学会", grades:"高中（以高三为主力；严禁初中报名，不鼓励高一高二）", cycle:"1–2 年；高一学完高中化学后进入专题",
+  diff:5, radar:[5,4,5,5,4],
+  use:"决赛一、二等奖触发<b>强基破格入围</b>；集训队获保送资格。注：2026 年第 40 届决赛在上海举办（日期未公布）。",
+  rounds:[
+   {n:"第一轮 · 初赛（国初）", t:"2025 年 9 月 7 日 9:00–12:00", d:"全国统一笔试 3 小时。收获：<b>省级一 / 二 / 三等奖（一等奖比率 ≤1%）</b>。"},
+   {n:"第二轮 · 省队选拔", t:"9 月，各省三选一", d:"追加理论 + 实验 / 只追加理论 / 按初赛成绩直接取（2025 年多数省选第三种）。收获：<b>国决资格</b>（2025 届全国 608 人）。"},
+   {n:"第三轮 · 决赛（国决）", t:"2025 年 10 月 24–29 日（合肥）", d:"理论 4 小时 + 实验 4–5 小时（7:3）。收获：<b>全国一 / 二 / 三等奖</b>（2025 届：一等奖 208、二等奖 248、三等奖 152）；一、二等奖触发强基破格。"},
+   {n:"终点 · 国家集训队", t:"冬令营后约三周选拔 4 人", d:"收获：<b>保送资格</b>；IChO 代表队。"}
+  ],
+  note:"2025 届国决提前至 10 月，非惯例的 11 月末；上海赛区省队选拔方式与名额未逐项核实。"},
+ {id:"bio", name:"全国中学生生物学联赛 + 竞赛", cat:"phys", tier:"第一档 · 国家级学科奥赛", wl:"yes", wlText:"白名单内",
+  org:"中国植物学会 / 中国动物学会", grades:"高一、高二（每人最多参加 2 次联赛；初中、高三严禁）", cycle:"约 1 年；高一系统学完普通生物学，高二冲联赛 / 国赛",
+  diff:4, radar:[4,3,4,5,4],
+  use:"国赛金 / 银牌触发<b>强基破格入围</b>；集训队获保送资格。",
+  rounds:[
+   {n:"第一轮 · 省内选拔", t:"各省自定（如广东 2025 年 4 月 13 日）", d:"参加人数约为联赛名额 5 倍。收获：<b>联赛资格</b>。"},
+   {n:"第二轮 · 全国联赛", t:"2025 年 5 月 11 日 10:00–12:30（报名 3 月 31 日前）", d:"判断题形式，内容为大学普通生物学水平。收获：<b>省级一 / 二 / 三等奖</b>（基础名额上限：一等奖 60 人 / 省、二等奖 200、三等奖 300）。"},
+   {n:"第三轮 · 全国竞赛（国赛）", t:"2025 年 8 月（西安铁一中）", d:"理论 + 实验各 50%，理论前 240 名进实验；每省队 14 个基础名额 + 奖励名额。收获：<b>金牌约前 150 名 / 银牌 151–410 名 / 铜牌其余</b>；金银牌触发强基破格。"},
+   {n:"终点 · 国家集训队", t:"国赛后冬令营选拔", d:"按国赛 10% + 学习能力 10% + 理论 30% + 实验 30% + 面试 20% 选 4 人。收获：<b>保送资格</b>；IBO 代表队。"}
+  ],
+  note:"五大学科中时间最早的一条线：联赛在 5 月、国赛在 8 月；上海赛区省内选拔日期与省队人数未逐项核实。"},
+ {id:"noi", name:"信息学阶梯：CSP-J/S → NOIP → 省选 → NOI", cat:"info", tier:"第一档 · 国家级学科奥赛", wl:"yes", wlText:"白名单内（NOI 系列）",
+  org:"中国计算机学会（CCF）", grades:"小学四五年级起步学 C++；CSP 须满 12 周岁；NOIP 仅高中生", cycle:"全程最长链条：CSP-J 约 1–2 年（每周 4–6 小时 + 300–500 道题强度下，二等可达、一等约 2 年）+ CSP-S 1–2 年 + NOIP 约 1 年；12 周岁前只能学不能认证，可用 GESP 衔接",
+  diff:5, radar:[5,5,5,5,4],
+  use:"NOI 金 / 银牌触发<b>强基破格入围</b>；金牌前 50 名进集训队保送清北。CSP / NOIP 省级奖项本身不触发破格。",
+  rounds:[
+   {n:"CSP 第一轮（笔试）", t:"2025 年 9 月 20 日（报名 6 月 27 日开放、9 月 6 日截止）", d:"J 组 9:30–11:30、S 组 14:30–16:30，各 2 小时。收获：<b>第二轮资格</b>（上海 2025 届分数线：J 组 64 分、S 组 56.5 分）。"},
+   {n:"CSP 第二轮（上机）", t:"2025 年 11 月 1 日", d:"J 组 3.5 小时、S 组 4 小时。收获：<b>入门 / 提高级一 / 二 / 三等奖认证证书</b>；CSP-S 第二轮成绩是 NOIP 报名资格核心凭证。"},
+   {n:"NOIP", t:"2025 年 11 月 29 日 8:30–13:00", d:"上机 4.5 小时 4 道题。<b>不接受个人报名</b>，名额分 A 基本 30 人 / B 激励 / C 推荐 / D 女生专项，初中生仅'体验'。收获：<b>省级一 / 二 / 三等奖</b>；省一是省选门槛。"},
+   {n:"省选", t:"4 月上旬，两天上机", d:"收获：<b>每省 5 人省队资格</b>（NOI 正式选手）。"},
+   {n:"NOI", t:"7 月下旬，两天（满分 700，全国约 300 人）", d:"收获：<b>前 50 名金牌</b>（集训队、保送清北）、51–200 名银牌、其余铜牌；金银牌触发强基破格。"}
+  ],
+  note:"NOIP 上海名额约 327 个；上海赛区各类名额的细分与 CSP-S 顺延分数线、NOI 2025 确切日期未逐项核实。"},
+ {id:"amc", name:"AMC 8 / 10 / 12（美国数学竞赛）", cat:"math", tier:"国际赛事", wl:"no", wlText:"非白名单 · 国际赛事",
+  org:"美国数学协会（MAA）引进", grades:"AMC8：8 年级及以下；AMC10 / 12：10 / 12 年级及以下", cycle:"AMC8 备考约 3–6 个月（真题 + 专题）",
+  diff:3, radar:[3,2,3,1,2],
+  use:"证书<b>不能与国内升学政策挂钩</b>；三公录取画像中的 AMC8 高分是民间经验口径，非官方门槛。AMC10 / 12 高分可晋级 AIME。",
+  rounds:[
+   {n:"AMC8", t:"每年 1 月（2026 届 1 月 22 日）", d:"收获：<b>Honor Roll、Distinction（前 1%）</b>等证书。常作袋鼠之后的进阶衔接。"},
+   {n:"AMC10 / 12", t:"每年 11 月（2025 年 11 月 6 / 12 日）", d:"收获：Distinction 等证书；高分<b>晋级 AIME</b>。"}
+  ],
+  note:"国际赛事引进项目，不在教育部白名单内。"},
+ {id:"kangaroo", name:"袋鼠数学（Math Kangaroo）", cat:"math", tier:"国际赛事", wl:"no", wlText:"非白名单 · 国际赛事",
+  org:"袋鼠数学国际组委会引进", grades:"1–12 年级，分 6 级", cycle:"趣味逻辑为主，6–8 周真题即可",
+  diff:1, radar:[1,1,2,1,1],
+  use:"定位是<b>数学启蒙与兴趣衔接</b>（常作 AMC8 前的启蒙），无国内升学政策作用。",
+  rounds:[
+   {n:"统一考试", t:"每年 3 月下旬（2025 届 3 月 29 日），报名上年 9 月起", d:"收获：<b>超级金奖（前 5%）至铜奖（前 45%）</b>分级证书。"}
+  ],
+  note:"低龄段最友好的数学赛事，重在参与和兴趣。"},
+ {id:"qcs", name:"上海市青少年科技创新大赛（青创赛）", cat:"sci", tier:"第三档 · 上海市级官方赛事", wl:"city", wlText:"市级官方 · 全国赛为白名单第 14 项",
+  org:"市科协、市教委等 15 家单位", grades:"12–17 岁（低年龄组 12–14、高年龄组 15–17）", cycle:"课题周期 6–12 个月（立项→查新→实验 / 制作→研究报告→答辩）",
+  diff:3, radar:[3,4,4,4,3],
+  use:"市级奖项进入<b>中考综评'创新精神与实践能力'板块</b>记录（只记录不加分）；高年龄组优秀者可经推荐进全国赛。",
+  rounds:[
+   {n:"第一轮 · 校 / 区赛", t:"秋冬，各区自定", d:"收获：<b>区级奖项 + 市赛推荐</b>。"},
+   {n:"第二轮 · 市赛初评", t:"网上申报 1 月前后（次级口径），3 月前专家初评", d:"第 41 届 4500 余件作品选 400 件。收获：<b>现场终评资格</b>。"},
+   {n:"第三轮 · 现场终评", t:"2026 年 3 月 27–29 日（上海科学会堂）", d:"问辩 + 动手实践考察 + 创新素养测评。收获：<b>市级一 / 二 / 三等奖、优胜奖、市科协主席奖</b>。"},
+   {n:"向上通道 · 全国青少年科技创新大赛", t:"推荐 6 月 1–30 日，现场 8 月中旬", d:"2025 年起改革：参赛对象改为 15–24 岁（少年组 15–17 岁），取消一二三等奖，前 10% 授'中国科协主席奖'；上海代表队少年组 5 人。收获：<b>全国级荣誉</b>。12–14 岁低年龄组不再有全国赛对应组别。"}
+  ],
+  note:"市赛网上申报确切窗口未核实（次级口径）；作品须为申报日前两年内完成。"},
+ {id:"yycup", name:"雏鹰杯红领巾科创达人挑战赛", cat:"sci", tier:"第三档 · 上海市级官方赛事", wl:"city", wlText:"市级官方",
+  org:"团市委、市教委、少先队市工委", grades:"小学 2 年级至初中", cycle:"3–6 个月（小发明 / 小课题 + 研究报告 + 查新查重）",
+  diff:2, radar:[2,2,3,3,2],
+  use:"上海科创赛事中<b>起步最早的官方赛事之一</b>，是青创赛之前的练兵场；成果可作综评记录材料。",
+  rounds:[
+   {n:"第一轮 · 申报", t:"9 月起经区科创大赛推选；专题项目个人网上报名 10 月 20 日截止", d:"提交申报表 + 作品 + 查新报告。"},
+   {n:"第二轮 · 区级评审遴选", t:"11 月下旬公示后上报市少工委", d:"区级不单独设奖（如浦东推荐名额 120 项）。收获：<b>市级参赛资格</b>。"},
+   {n:"第三轮 · 市级终评（'小院士'决选）", t:"2025 届为 2026 年 1 月 11 日", d:"收获：<b>市级特等奖 / 一二三等奖 / 入围奖</b>；'小院士'（2025 届 10 人）从特等奖和一等奖中择优产生。"}
+  ],
+  note:""},
+ {id:"mrzx", name:"明日科技之星", cat:"sci", tier:"第三档 · 上海市级官方赛事", wl:"city", wlText:"市级官方",
+  org:"市教委、市科委、上海科普教育发展基金会", grades:"小学生 3 人同校团队；中学生个人或 ≤3 人团队", cycle:"无固定课题周期，靠平时积累 + 答辩训练；区级推荐是门槛",
+  diff:3, radar:[3,2,3,3,2],
+  use:"市级荣誉称号类成果；综合素质测评型赛事，成果可作综评记录材料。",
+  rounds:[
+   {n:"第一轮 · 区级评审推荐", t:"春季（第 24 届闵行区级活动期 2025 年 12 月–2026 年 4 月）", d:"收获：<b>区级'明日科技之星' + 市级推荐</b>。"},
+   {n:"第二轮 · 市级网上评审", t:"4 月", d:"第 23 届 319 名入围终评。收获：<b>终评资格</b>。"},
+   {n:"第三轮 · 现场答辩 + 科学探究实践", t:"2025 年 5 月 10 日（同济大学）", d:"收获（第 23 届，10 月 28 日公布）：<b>'明日科技之星' 142 人、'提名' 301 人、'科技希望之星' 670 人</b>。"}
+  ],
+  note:"市教委通知为沪教委体〔2025〕5 号（2 月发布）。"},
+ {id:"future", name:"上海未来工程师大赛", cat:"sci", tier:"第三档 · 上海市级官方赛事", wl:"city", wlText:"市级官方（2004 年创办）",
+  org:"上海市级赛事", grades:"中小学 + 中职", cycle:"以学期计，随学校社团训练",
+  diff:2, radar:[2,2,3,3,2],
+  use:"结构 / 机械 / 软件 / 航天等 7 大系列的现场工程挑战，偏工程实践与团队协作；成果可作综评记录材料。",
+  rounds:[
+   {n:"校级申报 / 区级初评", t:"月份未核实", d:"经学校社团组织参赛。"},
+   {n:"市级决赛", t:"11 月（第 23 届 2025 年 11 月 7 日）", d:"979 支队伍、1700 余名学生进决赛，现场完成设计 + 制作 + 展示答辩。收获：<b>市级奖项</b>（等级设置未核实）。"}
+  ],
+  note:"校 / 区级月份与奖项等级设置未核实。"},
+ {id:"sql", name:"宋庆龄少年儿童发明奖", cat:"sci", tier:"第二档 · 教育部白名单第 4 项", wl:"yes", wlText:"白名单第 4 项",
+  org:"中国宋庆龄基金会、中国发明协会", grades:"小学至高中（小学 3 年级起，次级口径）", cycle:"发明类 3–6 个月",
+  diff:2, radar:[2,2,3,4,2],
+  use:"白名单内的发明类赛事；优秀作品另有澳门国际创新发明展交流通道。结果不作招生依据（白名单统一口径）。",
+  rounds:[
+   {n:"第一轮 · 地方申报 / 初评", t:"3–6 月", d:"第 20 届 4.6 万件参评，初评入围 590 件（入围率约 11%）。收获：<b>全国终评资格</b>。"},
+   {n:"第二轮 · 全国终评答辩 + 颁奖", t:"2025 年 8 月 14–17 日（河北雄安）", d:"收获：<b>金 / 银 / 铜奖</b>（发明作品 346 件：金 36 / 银 104 / 铜 206；人工智能编程 183 件；创意作品 61 件）。"}
+  ],
+  note:"时间安排为攻略站口径，未核官网；上海地区评选确切日期未核实。"},
+ {id:"wrc", name:"世界机器人大会青少年机器人设计与信息素养大赛", cat:"robot", tier:"第二档 · 教育部白名单第 2 项", wl:"yes", wlText:"白名单第 2 项",
+  org:"世界机器人大会体系", grades:"小学至高中", cycle:"搭建 + 编程 + 工程日志，战队制，备赛数月",
+  diff:3, radar:[3,3,4,4,2],
+  use:"经此赛道参赛可获<b>白名单赛事证书</b>（VEX 等国际赛道选手常经此通道）；结果不作招生依据。",
+  rounds:[
+   {n:"信息素养类（全国青少年信息素养大赛）", t:"报名 1 月 10 日–4 月 22 日 → 初赛 5 月 → 复赛（地区赛）6–7 月 → 总决赛 8 月", d:"收获：<b>白名单赛事证书</b>。开始准备：编程 / 开源课程基础，初赛前数月针对性训练。"},
+   {n:"机器人设计类", t:"城市 / 省级选拔赛全年滚动 → 全国总决赛", d:"上海站：2025 年 12 月 5–7 日徐汇青少年活动中心，1800 余选手；全国总决赛 2025 年 9 月 29 日绵阳开幕。收获：<b>全国奖项</b>。"}
+  ],
+  note:"2026–2027 学年上海站已公布 11 月多场，以当年赛程为准。"},
+ {id:"vex", name:"VEX IQ / V5 机器人（国际）", cat:"robot", tier:"国际赛事", wl:"no", wlText:"非白名单 · 国际赛事（经世界机器人大会赛道可获白名单证书）",
+  org:"REC Foundation（国际）", grades:"IQ：小学–初中；V5：初中–高中", cycle:"完整赛季 10–12 个月，战队制",
+  diff:3, radar:[3,4,4,2,2],
+  use:"国际赛季制赛事：结构搭建、自动 + 手动程序、工程笔记。本身非白名单，经世界机器人大会赛道参赛可同时获白名单证书。",
+  rounds:[
+   {n:"赛季与城市赛", t:"赛季约 5 月至次年 5 月（新主题 5 月世锦赛后发布）", d:"城市赛 / 公开赛：如 2025 年 12 月上海城市选拔赛、2026 年 1 月斯坦星球专场。收获：<b>单场奖项</b>。"},
+   {n:"亚洲锦标赛中国选拔赛", t:"2025 年 12 月 4–7 日（海南）", d:"收获：<b>世锦赛名额竞争资格</b>。"},
+   {n:"世界锦标赛", t:"2025 年 5 月 7–15 日（达拉斯）", d:"收获：<b>世界级名次</b>。"}
+  ],
+  note:"2026 年世锦赛确切日期与各单场晋级名额规则未核实。"},
+ {id:"wyr", name:"“外研社杯”全国中学生外语素养大赛", cat:"lang", tier:"第二档 · 教育部白名单第 25 项", wl:"yes", wlText:"白名单第 25 项（已确认在列）· 唯一外语类",
+  org:"北京外国语大学主办", grades:"高中", cycle:"初赛靠长期积累；复赛起演讲专项训练数月；全程零收费",
+  diff:3, radar:[3,2,4,5,2],
+  use:"白名单内<b>唯一外语类</b>赛事，演讲 / 辩论 / 写作综合赛；结果不作招生依据（白名单统一口径）。",
+  rounds:[
+   {n:"初赛 · 线上笔试", t:"第 22 届：2025 年 11 月 10 日–12 月 21 日（45 分钟，100 分）", d:"收获：<b>初赛电子证书</b>。第 23 届初赛为 2026 年 9 月 19 日–11 月 15 日。"},
+   {n:"地区复赛", t:"2025 年 12 月 24 日–2026 年 1 月 25 日", d:"定题演讲视频。收获：<b>地区奖项证书</b>。"},
+   {n:"地区决赛", t:"2026 年 2 月 5–14 日", d:"现场面试。收获：<b>省级奖项（省一晋级全国）</b>。"},
+   {n:"全国总决赛", t:"2026 年 3 月 27–30 日（无锡）", d:"收获：<b>全国奖项证书</b>。"}
+  ],
+  note:""},
+ {id:"hope", name:"希望之星英语风采大会", cat:"lang", tier:"民间 / 媒体赛事", wl:"no", wlText:"非白名单",
+  org:"央视体系", grades:"幼儿组至高中分组", cycle:"口语长期训练，展示型赛事（自备演讲 + 才艺 + 即兴演讲）",
+  diff:2, radar:[2,3,3,1,1],
+  use:"展示型英语赛事，定位口语锻炼与舞台经验；<b>非白名单</b>，无升学政策作用。",
+  rounds:[
+   {n:"分会区选拔", t:"9–10 月启动 / 报名，逐轮至次年 5 月中旬", d:"资格评比 → 初评 → 复评 → 省级半决评 → 省级总评。收获：<b>各级证书</b>。"},
+   {n:"全国盛典", t:"2026 年度实际为 2026 年 8 月 4–10 日（长沙）", d:"收获：<b>全国奖项</b>；10 月电视播出。"}
+  ],
+  note:"各分会区逐轮确切月份由各分会区自行安排，未逐项核实；注意甄别地方机构仿办的分赛区。"},
+ {id:"nepts", name:"全国中学生英语能力测评（NEPTS）", cat:"lang", tier:"全国性测评", wl:"no", wlText:"白名单状态未核实",
+  org:"全国性测评（学校统一报名）", grades:"初中起（初一可报）", cycle:"随课准备",
+  diff:2, radar:[2,1,3,2,1],
+  use:"校内选拔型英语测评，获奖面较宽（总获奖比例 40%）；全国奖获奖者可参加次年暑假全国总评夏令营。",
+  rounds:[
+   {n:"报名", t:"9 月 1 日–10 月 11 日（2025 年第 33 届）", d:"学校统一报名。"},
+   {n:"初评", t:"11 月 9 日（笔试 + 听力 120 分钟）", d:"收获：<b>晋级终评资格</b>（晋级比例各省自定）。"},
+   {n:"终评", t:"12 月 7 日（笔试 150 分，或笔试 + 口试 180 分）", d:"收获：<b>全国一 / 二 / 三等奖</b>（一等奖 4%、二等奖 16%、三等奖 20%）。"}
+  ],
+  note:"当年时间表与终评晋级比例（各省自定）未逐项核实；简章明文不提倡培训班。"},
+ {id:"yst", name:"叶圣陶杯全国中学生新作文大赛", cat:"lang", tier:"民间认可度高 · 已移出新白名单", wl:"no", wlText:"已移出 2025—2028 白名单",
+  org:"中国当代文学研究会", grades:"高中（高一高二组等）", cycle:"写作长期积累 + 限时写作训练",
+  diff:3, radar:[3,2,5,4,2],
+  use:"写作类赛事（曾列 2022—2025 白名单第 27 项，2025—2028 新名单经逐项核对已不在列）；竞争极烈（第 22 届 97 万余人参赛、约 0.5% 进国赛）。结果不作招生依据。",
+  rounds:[
+   {n:"省级赛 · 投稿", t:"第 22 届：2024 年 11 月 1 日–2025 年 2 月 20 日截止", d:"收获：<b>省级奖项 + 国赛资格</b>（5000 余人进国赛）。"},
+   {n:"全国总决赛", t:"2025 年 7 月 12–13 日（济南）", d:"统一命题限时写作。收获：<b>特等奖 50 名、一等奖 1600 名、全国'十佳'小作家 10 名</b>；颁奖 2025 年 8 月 3 日。"}
+  ],
+  note:"认准中国当代文学研究会与官网——仿冒的'叶圣陶杯华人青少年作文大赛'等系列已被教育部 2023 年通报违规。叶圣陶杯已移出 2025—2028 白名单，第 23 届不宜再按白名单赛事表述；第 23 届赛程以官方通知为准。"},
+ {id:"xgn", name:"新概念作文大赛", cat:"lang", tier:"全国性文学奖项", wl:"no", wlText:"非白名单 · 官方无升学条款",
+  org:"中福会主办、《萌芽》承办", grades:"A 组中学生（初中至高中）", cycle:"写作长期积累，建议暑期完成初稿打磨",
+  diff:3, radar:[3,2,4,2,1],
+  use:"全国性文学奖项，价值在发表与文学履历（第 29 届新增'回形针计划'：获奖者选拔孵化为《萌芽》签约作者，共享 50 万元出版基金）；<b>官方无升学条款</b>。",
+  rounds:[
+   {n:"征稿", t:"第 29 届：2026 年 5 月 1 日启动、11 月 10 日截稿", d:"不命题不限体裁、5000 字内，纸质投稿（报名表仅附《萌芽》2026 年 5–11 月刊）。"},
+   {n:"初赛结果", t:"预计 2026 年 12 月–2027 年 1 月", d:"收获：<b>复赛资格</b>。"},
+   {n:"复赛 + 颁奖", t:"2027 年开春（第 28 届为 2026 年 2 月 6 日复赛、2 月 8 日颁奖，上海赛场）", d:"限时命题写作。收获：<b>奖杯 + 证书、杂志选登 / 结集出版</b>。"}
+  ],
+  note:"第 29 届新增严禁 AI 代写 / 辅助创作硬条款；凡收'报名费 / 评审费'的均为假冒。第 29 届复赛确切日期未核实。"},
+ {id:"artch", name:"艺术骨干学生通道（艺术单项 → 资格确认）", cat:"art", tier:"政策通道 · 高中招生", wl:"city", wlText:"政策明文通道",
+  org:"上海市教委（沪教委体〔2025〕10 号）", grades:"艺术单项小学起；升学用途要求八、九年级获奖或团龄积累，初三确认资格", cycle:"专项训练以年计；市级路线团龄须满 2 年（最晚初二入团）",
+  diff:3, radar:[3,5,3,5,5],
+  use:"上海中考环节<b>真实存在的降分投档通道</b>：过资格 + 现场评价 + 中考达线后录取（市级按自招网上签约预录取；区级在名额分配批次后、统一批次前投档）。一旦录取不得放弃。",
+  rounds:[
+   {n:"积累期 · 艺术单项 / 入团", t:"小学起；市级艺术团最晚初二入团", d:"艺术单项：区级选拔 5 月 → 市级比赛，获市级一 / 二 / 三等奖。注意：<b>单项获奖不能直接换市级骨干资格</b>，市级只走艺术团优秀团员路线；单项获奖是区级路线的报名条件之一。"},
+   {n:"资格确认 · 方案报备", t:"初三 3 月底前", d:"两条路线：市级＝市级学生艺术团优秀团员 + 连续团龄 2 年以上；区级＝八、九年级区级及以上个人三等奖以上（集体项目区级一等奖以上）或区级艺术团优秀团员（团龄 2 年以上）。"},
+   {n:"现场评价 + 公示", t:"市级 4 月中下旬 / 区级 5 月中旬，公示 5 个工作日", d:"收获：<b>艺术骨干学生资格</b>。"},
+   {n:"填志愿 + 录取", t:"学业考试结束后", d:"市级填不超过 2 个艺术类自招志愿、达学校自设最低投档线录取；区级统一批次填 1 个区艺体志愿、达公办普高最低投档线录取。"}
+  ],
+  note:"艺术单项市级决赛各项目月份未核实；具体门槛以当年市级认定文件为准。"},
+ {id:"sportch", name:"优秀体育学生通道（体育特长生）", cat:"art", tier:"政策通道 · 高中招生", wl:"city", wlText:"政策明文通道",
+  org:"上海市教委（沪教委体〔2025〕7 号）", grades:"初三应届；成绩窗口为近三年（七年级起积累）", cycle:"专项训练以年计，通常小学至初中持续训练",
+  diff:4, radar:[4,5,4,5,5],
+  use:"上海中考环节<b>真实存在的降分投档通道</b>：资格确认 + 专业测试 + 中考达线（市级须达规定分数线；区级须达普通高中最低投档线）。",
+  rounds:[
+   {n:"积累期 · 认定目录赛事拿名次", t:"七年级起（近三年成绩窗口）", d:"报名条件（市级）：认定目录内市级及以上赛事<b>个人项目前 5 名或集体项目前 6 名主力</b>，或区级比赛个人第 1 名 / 集体第 1 名主力。目录含足球、篮球、排球、乒乓球等项目（本次仅核实到球类部分）。"},
+   {n:"资格确认 · 方案报备", t:"初三 3 月 14 日前", d:"收获：<b>现场评价资格</b>。"},
+   {n:"现场评价 + 公示", t:"4 月中下旬，公示 5 个工作日", d:"专项素质 / 运动技能 / 参赛表现，全程录像，按招生规模 2 倍择优。收获：<b>优秀体育学生资格</b>。"},
+   {n:"填志愿 + 录取", t:"学业考试结束后", d:"填不超过 2 个体育类自招志愿（与艺术类合计不超过 2 个）；市级参照自招网上签约预录取，区级在统一批次投档。"}
+  ],
+  note:"体育认定目录完整名单未核实（仅核实球类部分），以沪教委体〔2025〕7 号附件 2 为准。"}
+];
+var RADAR_DIMS = ["竞赛难度","备赛周期","竞争强度","政策认可","升学作用"];
+var CMP_COLORS = ["#b3372c","#1d6fb8","#0e7a6d"];
+</script>
+
+<script>
+/* ================= Render: filters ================= */
+function esc(s){ return s; } /* data is authored in-page, already HTML-safe markup */
+function chipHTML(c){
+  var dot = c.id==="all" ? "" : '<span class="dot catdot c-'+c.id+'" style="background:var(--cat)"></span>';
+  return '<button type="button" class="fchip'+(c.id==="all"?' on':'')+'" data-f="'+c.id+'" aria-pressed="'+(c.id==="all"?'true':'false')+'">'+dot+c.name+'</button>';
+}
+document.getElementById("tlFilters").innerHTML = CATS.map(chipHTML).join("");
+document.getElementById("certFilters").innerHTML = CATS.filter(function(c){return c.id!=="policy";}).map(chipHTML).join("");
+
+/* ================= Render: fishbone ================= */
+var tlEl = document.getElementById("timelineEl");
+tlEl.innerHTML = GRADES.map(function(gr, i){
+  var side = i % 2 === 0 ? "left" : "right";
+  var items = gr.items.map(function(it){
+    var lis = "";
+    if(it.f) lis += '<li><b>重点</b>'+it.f+'</li>';
+    if(it.n) lis += '<li class="'+(it.w?'warn':'')+'"><b>'+(it.w?'注意':'说明')+'</b>'+it.n+'</li>';
+    if(it.g) lis += '<li class="gate"><b>时间 Gate</b>'+it.g+'</li>';
+    return '<div class="item c-'+it.c+'" data-cat="'+it.c+'">'
+      + '<h4><span class="catchip"><span class="dot catdot" style="background:var(--cat);width:7px;height:7px;border-radius:50%;display:inline-block"></span>'+CATNAME[it.c]+'</span>'+it.t+'</h4>'
+      + (it.ph ? '<p class="phase">'+it.ph+'</p>' : '')
+      + '<p class="desc">'+it.d+'</p>'
+      + (lis ? '<ul class="kv">'+lis+'</ul>' : '')
+      + '</div>';
+  }).join("");
+  var note = '<div class="side-note"><span class="stage">'+gr.stage+'</span>'+gr.side+'</div>';
+  return '<section class="grade '+side+' closed">'
+    + (side==="right" ? note : '')
+    + '<div class="gcard"><button type="button" class="ghead" aria-expanded="false"><span class="gname">'+gr.g+'</span><span class="stage-tag">'+gr.stage+'</span><span class="chev">▾</span></button><div class="gbody">'+items+'</div></div>'
+    + '<div class="node"><div class="ball">'+gr.g+'</div><div class="age">'+gr.age+'</div></div>'
+    + (side==="left" ? note : '')
+    + '</section>';
+}).join("");
+
+/* grade expand/collapse: DOM order is card,node for left; note,card,node for right — use delegation */
+tlEl.addEventListener("click", function(e){
+  var h = e.target.closest(".ghead"); if(!h) return;
+  var sec = h.closest(".grade"); sec.classList.toggle("closed");
+  h.setAttribute("aria-expanded", sec.classList.contains("closed") ? "false" : "true");
+});
+document.getElementById("expandAll").addEventListener("click", function(){
+  document.querySelectorAll(".grade.closed").forEach(function(s){ s.classList.remove("closed"); s.querySelector(".ghead").setAttribute("aria-expanded","true"); });
+});
+document.getElementById("collapseAll").addEventListener("click", function(){
+  document.querySelectorAll(".grade").forEach(function(s){ s.classList.add("closed"); s.querySelector(".ghead").setAttribute("aria-expanded","false"); });
+});
+
+/* timeline filter */
+var tlFilter = "all";
+document.getElementById("tlFilters").addEventListener("click", function(e){
+  var b = e.target.closest(".fchip"); if(!b) return;
+  tlFilter = b.dataset.f;
+  this.querySelectorAll(".fchip").forEach(function(x){ var on = x===b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on?"true":"false"); });
+  applyTlFilter();
+});
+function applyTlFilter(){
+  document.querySelectorAll(".grade").forEach(function(sec){
+    var anyVisible = false;
+    sec.querySelectorAll(".item").forEach(function(it){
+      var show = tlFilter==="all" || it.dataset.cat===tlFilter;
+      it.classList.toggle("dim", !show);
+      if(show) anyVisible = true;
+    });
+    sec.style.display = (tlFilter==="all" || anyVisible) ? "" : "none";
+    if(tlFilter!=="all" && anyVisible){
+      sec.classList.remove("closed");
+      sec.querySelector(".ghead").setAttribute("aria-expanded","true");
+    }
+  });
+}
+
+/* ================= Radar chart ================= */
+function radarSVG(values, size, color, label){
+  var cx = size/2, cy = size/2, R = size/2 - 52;
+  var pts = function(scale){
+    return values.map(function(v,i){
+      var a = -Math.PI/2 + i*2*Math.PI/values.length;
+      var r = R * (v/5) * scale;
+      return (cx + r*Math.cos(a)).toFixed(1)+","+(cy + r*Math.sin(a)).toFixed(1);
+    }).join(" ");
+  };
+  var grid = "", axes = "", labels = "";
+  for(var ring=1; ring<=5; ring++){
+    var rp = values.map(function(_,i){
+      var a = -Math.PI/2 + i*2*Math.PI/values.length;
+      var r = R*ring/5;
+      return (cx + r*Math.cos(a)).toFixed(1)+","+(cy + r*Math.sin(a)).toFixed(1);
+    }).join(" ");
+    grid += '<polygon points="'+rp+'" fill="none" stroke="var(--line)" stroke-width="1"/>';
+  }
+  values.forEach(function(_,i){
+    var a = -Math.PI/2 + i*2*Math.PI/values.length;
+    var x = cx + R*Math.cos(a), y = cy + R*Math.sin(a);
+    axes += '<line x1="'+cx+'" y1="'+cy+'" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="var(--line)" stroke-width="1"/>';
+    var lx = cx + (R+19)*Math.cos(a), ly = cy + (R+15)*Math.sin(a);
+    var anchor = Math.abs(Math.cos(a))<0.35 ? "middle" : (Math.cos(a)>0 ? "start" : "end");
+    labels += '<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" text-anchor="'+anchor+'" dominant-baseline="middle" font-size="10.5" fill="var(--ink3)">'+RADAR_DIMS[i]+'</text>';
+  });
+  var dots = values.map(function(v,i){
+    var a = -Math.PI/2 + i*2*Math.PI/values.length;
+    var r = R*v/5;
+    return '<circle cx="'+(cx+r*Math.cos(a)).toFixed(1)+'" cy="'+(cy+r*Math.sin(a)).toFixed(1)+'" r="3" fill="'+color+'"/>';
+  }).join("");
+  return '<svg width="'+size+'" height="'+size+'" viewBox="-18 -10 '+(size+36)+' '+(size+20)+'" role="img" aria-label="'+(label||"雷达图")+'">'
+    + grid + axes
+    + '<polygon points="'+pts(1)+'" fill="'+color+'" fill-opacity="0.18" stroke="'+color+'" stroke-width="2"/>'
+    + dots + labels + '</svg>';
+}
+function multiRadarSVG(list, size){
+  var cx = size/2, cy = size/2, R = size/2 - 40;
+  var grid = "", axes = "", labels = "", polys = "";
+  for(var ring=1; ring<=5; ring++){
+    var rp = RADAR_DIMS.map(function(_,i){
+      var a = -Math.PI/2 + i*2*Math.PI/RADAR_DIMS.length;
+      var r = R*ring/5;
+      return (cx + r*Math.cos(a)).toFixed(1)+","+(cy + r*Math.sin(a)).toFixed(1);
+    }).join(" ");
+    grid += '<polygon points="'+rp+'" fill="none" stroke="var(--line)" stroke-width="1"/>';
+  }
+  RADAR_DIMS.forEach(function(d,i){
+    var a = -Math.PI/2 + i*2*Math.PI/RADAR_DIMS.length;
+    axes += '<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+R*Math.cos(a)).toFixed(1)+'" y2="'+(cy+R*Math.sin(a)).toFixed(1)+'" stroke="var(--line)" stroke-width="1"/>';
+    var lx = cx + (R+24)*Math.cos(a), ly = cy + (R+18)*Math.sin(a);
+    var anchor = Math.abs(Math.cos(a))<0.35 ? "middle" : (Math.cos(a)>0 ? "start" : "end");
+    labels += '<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" text-anchor="'+anchor+'" dominant-baseline="middle" font-size="12" fill="var(--ink2)">'+d+'</text>';
+  });
+  list.forEach(function(c, ci){
+    var pts = c.radar.map(function(v,i){
+      var a = -Math.PI/2 + i*2*Math.PI/RADAR_DIMS.length;
+      var r = R*v/5;
+      return (cx + r*Math.cos(a)).toFixed(1)+","+(cy + r*Math.sin(a)).toFixed(1);
+    }).join(" ");
+    polys += '<polygon points="'+pts+'" fill="'+CMP_COLORS[ci]+'" fill-opacity="0.13" stroke="'+CMP_COLORS[ci]+'" stroke-width="2"/>';
+  });
+  return '<svg width="'+size+'" height="'+size+'" viewBox="-34 -12 '+(size+54)+' '+(size+24)+'" role="img" aria-label="雷达对比图" style="max-width:100%;height:auto">'+grid+axes+polys+labels+'</svg>';
+}
+
+/* ================= Render: certs ================= */
+function stars(n){
+  var s = "";
+  for(var i=1;i<=5;i++) s += i<=n ? "★" : '<span class="off">★</span>';
+  return s;
+}
+var certGrid = document.getElementById("certGrid");
+function certLine(c){
+  var t = c.use.replace(/<[^>]+>/g, "");
+  return t.length > 54 ? t.slice(0, 54) + "…" : t;
+}
+certGrid.innerHTML = CERTS.map(function(c, ci){
+  var dims = RADAR_DIMS.map(function(d,i){
+    return '<div><span style="width:64px">'+d+'</span><span class="bar"><i style="width:'+(c.radar[i]*20)+'%"></i></span><span class="v">'+c.radar[i]+'</span></div>';
+  }).join("");
+  var rounds = c.rounds.map(function(r){
+    return '<div class="round"><span class="rn">'+r.n+'</span><span class="rt">'+r.t+'</span><p>'+r.d+'</p></div>';
+  }).join("");
+  return '<article class="cert c-'+c.cat+(ci>=6?' overflow-hidden-card':'')+'" data-cat="'+c.cat+'" data-name="'+c.name+'" id="cert-'+c.id+'">'
+    + '<div class="crow"><button type="button" class="crow-toggle" aria-expanded="false">'
+    + '<span class="crow-name">'+c.name+'</span>'
+    + '<span class="crow-line">'+certLine(c)+'</span></button>'
+    + '<span class="crow-side"><span class="stars">'+stars(c.diff)+'</span><span class="crow-diff">难度 '+c.diff+' / 5</span></span>'
+    + '<label class="cmp"><input type="checkbox" class="cmpbox" value="'+c.id+'" aria-label="将'+c.name+'加入对比"> 加入对比</label></div>'
+    + '<div class="cert-body">'
+    + '<div class="cbadges"><span class="badge wl-city">'+c.tier+'</span><span class="badge wl-'+c.wl+'">'+c.wlText+'</span><span class="badge wl-no">'+CATNAME[c.cat]+'</span></div>'
+    + '<div class="meta"><div><b>主办：</b>'+c.org+'</div><div><b>适合年级：</b>'+c.grades+'</div><div><b>备赛周期：</b>'+c.cycle+'</div></div>'
+    + '<div class="mid"><div class="radar-wrap">'+radarSVG(c.radar, 196, "#0e7a6d", c.name+"雷达图")+'<div class="radar-cap">五维雷达（1–5 分）</div></div>'
+    + '<div class="side"><div class="dims">'+dims+'</div></div></div>'
+    + '<div class="use"><b>升学作用：</b>'+c.use+'</div>'
+    + (c.note ? '<p class="cnote" style="margin:10px 0 0"><b>注意：</b>'+c.note+'</p>' : '')
+    + '<div class="rounds"><h4>逐轮时间线 · 每轮收获</h4>'+rounds+'</div>'
+    + '</div></article>';
+}).join("");
+
+certGrid.addEventListener("click", function(e){
+  var b = e.target.closest(".crow-toggle"); if(!b) return;
+  var card = b.closest(".cert"); card.classList.toggle("open");
+  b.setAttribute("aria-expanded", card.classList.contains("open") ? "true" : "false");
+});
+
+/* cert filter + search */
+var certFilter = "all";
+document.getElementById("certFilters").addEventListener("click", function(e){
+  var b = e.target.closest(".fchip"); if(!b) return;
+  certFilter = b.dataset.f;
+  this.querySelectorAll(".fchip").forEach(function(x){ var on = x===b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on?"true":"false"); });
+  applyCertFilter();
+});
+document.getElementById("certSearch").addEventListener("input", applyCertFilter);
+var certShowAll = false;
+document.getElementById("certMoreBtn").addEventListener("click", function(){
+  certShowAll = true;
+  document.getElementById("certMoreWrap").style.display = "none";
+  applyCertFilter();
+});
+function applyCertFilter(){
+  var q = document.getElementById("certSearch").value.trim();
+  var browsing = certFilter==="all" && !q;
+  document.querySelectorAll(".cert").forEach(function(card, idx){
+    var okCat = certFilter==="all" || card.dataset.cat===certFilter;
+    var okQ = !q || card.dataset.name.indexOf(q) >= 0;
+    card.classList.toggle("hidden", !(okCat && okQ));
+    card.classList.toggle("overflow-hidden-card", browsing && !certShowAll && idx>=6);
+  });
+  document.getElementById("certMoreWrap").style.display = (browsing && !certShowAll) ? "" : "none";
+}
+
+document.getElementById("certMoreBtn").textContent = "显示全部 "+CERTS.length+" 张证书卡片（当前先看 6 张）";
+function renderCompare(){
+  var wrap = document.getElementById("compareBox");
+  if(compareSet.length === 0){ wrap.classList.remove("show"); return; }
+  wrap.classList.add("show");
+  var list = compareSet.map(function(id){ return CERTS.find(function(c){ return c.id===id; }); });
+  document.getElementById("compareSvg").innerHTML = multiRadarSVG(list, 330);
+  document.getElementById("compareLegend").innerHTML = list.map(function(c, i){
+    return '<div><span class="sw" style="background:'+CMP_COLORS[i]+'"></span><span><b>'+c.name+'</b><br><span style="color:var(--ink3);font-size:12.5px">难度 '+c.diff+'/5 · '+RADAR_DIMS.map(function(d,j){ return d+" "+c.radar[j]; }).join(" / ")+'</span></span></div>';
+  }).join("");
+}
+</script>
+
+<script>
+/* ================= 渐进式披露：展开 / 收起 ================= */
+function setMore(btn, open){
+  var panel = btn.nextElementSibling;
+  while(panel && !panel.classList.contains("expandable")) panel = panel.nextElementSibling;
+  if(!panel) return;
+  panel.classList.toggle("open", open);
+  btn.setAttribute("aria-expanded", open ? "true" : "false");
+  var t = btn.childNodes[0];
+  if(t && t.nodeType===3){
+    if(open && t.textContent.indexOf("展开")>=0) t.textContent = t.textContent.replace("展开","收起");
+    if(!open && t.textContent.indexOf("收起")>=0) t.textContent = t.textContent.replace("收起","展开");
+  }
+}
+document.addEventListener("click", function(e){
+  var b = e.target.closest("[data-more]"); if(!b) return;
+  setMore(b, b.getAttribute("aria-expanded") !== "true");
+});
+document.querySelectorAll(".pg-head").forEach(function(h){
+  h.addEventListener("click", function(){
+    var g = h.closest(".pgroup");
+    var open = h.getAttribute("aria-expanded") !== "true";
+    h.setAttribute("aria-expanded", open ? "true" : "false");
+    g.classList.toggle("open", open);
+    g.querySelector(".expandable").classList.toggle("open", open);
+  });
+});
+function allDetails(open){
+  document.querySelectorAll("[data-more]").forEach(function(b){ setMore(b, open); });
+  document.querySelectorAll(".pg-head").forEach(function(h){
+    h.setAttribute("aria-expanded", open ? "true" : "false");
+    h.closest(".pgroup").classList.toggle("open", open);
+    h.closest(".pgroup").querySelector(".expandable").classList.toggle("open", open);
+  });
+  document.querySelectorAll("details.tdetails").forEach(function(d){ d.open = open; });
+  document.querySelectorAll(".cert").forEach(function(card){ card.classList.toggle("open", open); var b = card.querySelector(".crow-toggle"); if(b) b.setAttribute("aria-expanded", open ? "true" : "false"); });
+  if(open){
+    document.querySelectorAll(".grade.closed").forEach(function(s){ s.classList.remove("closed"); s.querySelector(".ghead").setAttribute("aria-expanded","true"); });
+    if(!certShowAll){ certShowAll = true; applyCertFilter(); }
+  } else {
+    document.querySelectorAll(".grade").forEach(function(s){ s.classList.add("closed"); s.querySelector(".ghead").setAttribute("aria-expanded","false"); });
+  }
+}
+document.getElementById("openAllDetails").addEventListener("click", function(){ allDetails(true); });
+document.getElementById("closeAllDetails").addEventListener("click", function(){ allDetails(false); });
+</script>
+
+<script>
+/* ================= 滚动叙事：步骤驱动钉住视觉 + 数字滚动 ================= */
+(function(){
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll("[data-scrolly]").forEach(function(root){
+    var steps = Array.prototype.slice.call(root.querySelectorAll(".step"));
+    var items = Array.prototype.slice.call(root.querySelectorAll("[data-viz]"));
+    if(!steps.length) return;
+    function activate(step){
+      steps.forEach(function(s){ s.classList.toggle("active", s === step); });
+      var set = (step.getAttribute("data-set") || "").split(",");
+      items.forEach(function(v){ v.classList.toggle("active", set.indexOf(v.getAttribute("data-viz")) > -1); });
+    }
+    activate(steps[0]);
+    if(reduce || !("IntersectionObserver" in window)) return;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) activate(en.target); });
+    }, { rootMargin: "-38% 0px -55% 0px", threshold: 0 });
+    steps.forEach(function(s){ io.observe(s); });
+  });
+  /* 关键数字滚动到终值 */
+  function countUp(el){
+    var m = el.textContent.match(/^(\d+)([\s\S]*)$/);
+    if(!m) return;
+    var target = parseInt(m[1], 10), suffix = m[2];
+    if(reduce || target === 0) return;
+    var t0 = null, dur = 900;
+    function tick(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
+      if(p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  var nums = document.querySelectorAll(".stat .num");
+  if(("IntersectionObserver" in window) && !reduce){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ countUp(en.target); io2.unobserve(en.target); } });
+    }, { threshold: 0.4 });
+    nums.forEach(function(n){ io2.observe(n); });
+  }
+})();
+</script>
+</body>
+</html>
